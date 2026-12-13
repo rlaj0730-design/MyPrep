@@ -1,0 +1,143 @@
+.fl {
+  --fl-bg: #f8f7f2;
+  --fl-card: #ffffff;
+  --fl-soft: #f0f1e8;
+  --fl-line: #e0e5d7;
+  --fl-text: #294534;
+  --fl-sub: #617159;
+  --fl-eyebrow: #7a9a68;
+  --fl-accent: #2c5440;
+  --fl-on: #ffffff;
+  --fl-tint: #e6efdc;
+  --fl-warn: #8a5a00;
+  --fl-warn-bg: #fff3d4;
+
+  display: grid;
+  gap: 20px;
+  align-content: start;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 0 28px;
+  background: transparent;
+  color: var(--fl-text);
+}
+:root[data-theme="dark"] .fl {
+  --fl-bg: #161c18;
+  --fl-card: #1f2822;
+  --fl-soft: #28332b;
+  --fl-line: #33423a;
+  --fl-text: #e6efe8;
+  --fl-sub: #a2b2a5;
+  --fl-eyebrow: #8fb97a;
+  --fl-accent: #8fd1a8;
+  --fl-on: #10281a;
+  --fl-tint: #25392b;
+  --fl-warn: #f0b43c;
+  --fl-warn-bg: #3a2f12;
+}
+.fl *, .fl *::before, .fl *::after { box-sizing: border-box; }
+.fl button { font-family: inherit; cursor: pointer; }
+.fl button:disabled { opacity: 0.5; cursor: not-allowed; }
+.fl button:focus-visible, .fl input:focus-visible {
+  outline: 3px solid var(--fl-accent);
+  outline-offset: 2px;
+}
+
+/* 공통 제목, 안내 */
+.fl-step { font-size: 0.85rem; font-weight: 700; color: var(--fl-eyebrow); }
+.fl-h { margin: 6px 0 8px; font-size: 25px; line-height: 1.5; font-weight: 500; color: var(--fl-text); }
+.fl-sub { margin: 0; color: var(--fl-sub); font-size: 13px; line-height: 1.8; }
+.fl-note { margin: 0; color: var(--fl-sub); font-size: 0.85rem; }
+.fl-status, .fl-alert { margin: 0; padding: 12px 14px; border-radius: 14px; font-size: 0.95rem; }
+.fl-status { background: var(--fl-tint); color: var(--fl-text); }
+.fl-alert { background: var(--fl-warn-bg); color: var(--fl-warn); }
+.fl-empty-hint {
+  margin: 0; padding: 22px 16px; text-align: center; color: var(--fl-sub);
+  border: 1.5px dashed var(--fl-line); border-radius: 18px; background: var(--fl-soft);
+}
+
+/* ② 재료 확인 */
+.fl-photo {
+  overflow: hidden; border-radius: 20px;
+  border: 1px solid var(--fl-line); background: var(--fl-soft);
+}
+.fl-photo img { display: block; width: 100%; max-height: 220px; object-fit: cover; }
+.fl-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.fl-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 42px; padding: 8px 14px; border-radius: 999px;
+  border: 1.5px solid var(--fl-accent); background: var(--fl-tint);
+  color: var(--fl-text); font-size: 13px; font-weight: 600;
+  transition: transform 0.1s ease;
+}
+.fl-chip:active { transform: scale(0.97); }
+.fl-chip small { font-size: 0.75rem; font-weight: 500; color: var(--fl-sub); }
+.fl-chip.is-low { border-style: dashed; border-color: var(--fl-warn); background: var(--fl-warn-bg); color: var(--fl-warn); }
+.fl-chip.is-low small { color: var(--fl-warn); }
+.fl-chip.is-off {
+  border-color: var(--fl-line); background: var(--fl-card);
+  color: var(--fl-sub); text-decoration: line-through;
+}
+.fl-add { display: flex; gap: 8px; }
+.fl-add input {
+  flex: 1; min-width: 0; height: 50px; padding: 0 16px; border-radius: 18px;
+  border: 1.5px solid var(--fl-line); background: var(--fl-card);
+  color: var(--fl-text); font-size: 1rem;
+}
+.fl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fl-btn {
+  min-height: 46px; padding: 10px 16px; border-radius: 12px;
+  border: 1px solid var(--fl-line); background: var(--fl-card);
+  color: var(--fl-text); font-size: 0.95rem; font-weight: 700;
+}
+.fl-btn.primary {
+  width: 100%; min-height: 48px; height: auto; border-color: var(--fl-accent);
+  background: var(--fl-accent); color: var(--fl-on); font-size: 14px;
+}
+
+/* ③ 추천 결과 */
+.fl-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.fl-tag { padding: 4px 11px; border-radius: 999px; font-size: 0.82rem; background: var(--fl-soft); color: var(--fl-sub); }
+.fl-tag.m { background: var(--fl-tint); color: var(--fl-text); font-weight: 700; }
+.fl-card {
+  display: grid; gap: 12px; padding: 16px; border-radius: 14px;
+  border: 1px solid var(--fl-line); background: var(--fl-card);
+}
+.fl-ctop { display: grid; grid-template-columns: 88px 1fr auto; gap: 14px; align-items: center; cursor: pointer; }
+.fl-ctop:focus-visible { outline: 3px solid var(--fl-accent); outline-offset: 4px; border-radius: 18px; }
+.fl-chev { color: var(--fl-sub); font-size: 1.6rem; line-height: 1; }
+.fl-thumb {
+  width: 88px; height: 88px; border-radius: 18px; object-fit: cover;
+  background: var(--fl-soft); display: grid; place-items: center; font-size: 2rem;
+}
+.fl-meta { color: var(--fl-sub); font-size: 0.82rem; }
+.fl-title { margin: 2px 0 8px; font-size: 1.1rem; line-height: 1.35; font-weight: 500; color: var(--fl-text); }
+.fl-rate { display: flex; justify-content: space-between; margin-bottom: 4px; color: var(--fl-sub); font-size: 0.85rem; }
+.fl-rate b { color: var(--fl-text); }
+.fl-bar { height: 8px; overflow: hidden; border-radius: 999px; background: var(--fl-soft); }
+.fl-bar i { display: block; height: 100%; border-radius: inherit; background: var(--fl-accent); }
+.fl-more {
+  padding: 8px 0 2px; border: 0; border-top: 1px solid var(--fl-line);
+  background: none; color: var(--fl-sub); font-size: 0.9rem;
+}
+.fl-lines { margin: 0; padding-left: 20px; color: var(--fl-sub); font-size: 0.92rem; line-height: 1.7; }
+.fl-empty {
+  padding: 28px 16px; text-align: center; border-radius: 20px;
+  border: 1.5px dashed var(--fl-line); background: var(--fl-soft);
+}
+.fl-empty p { margin: 6px 0 0; color: var(--fl-sub); }
+/* 재료 확인과 검색 결과는 원본 앱의 본문 폭·글꼴을 사용한다. 시작 화면은 ic-* 원본 스타일을 사용한다. */
+.app-shell .fl { width: 100%; min-width: 0; }
+.app-shell .fl :is(.fl-h,.fl-title) { font-family: "Noto Serif KR", "Batang", Georgia, serif; font-weight: 600; }
+.app-shell .fl .fl-title { font-size: 18px; line-height: 1.5; }
+.app-shell .fl :is(.fl-step,.fl-note,.fl-meta,.fl-rate,.fl-tag,.fl-more) { font-size: 12px; line-height: 1.6; }
+.app-shell .fl .fl-ctop { grid-template-columns: 80px minmax(0,1fr) 14px; gap: 12px; }
+.app-shell .fl .fl-thumb { width: 80px; height: 88px; border-radius: 10px; }
+.app-shell .fl .fl-lines { font-size: 13px; line-height: 1.8; }
+.app-shell .fl :is(.fl-status,.fl-alert) { font-size: 13px; line-height: 1.7; }
+.app-shell .fl .fl-row > button { min-width: 0; }
+@media (max-width: 350px) {
+  .app-shell .fl .fl-ctop { grid-template-columns: 64px minmax(0,1fr) 12px; gap: 8px; }
+  .app-shell .fl .fl-thumb { width: 64px; height: 76px; }
+  .app-shell .fl .fl-title { font-size: 16px; }
+}

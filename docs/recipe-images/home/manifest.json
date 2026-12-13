@@ -1,0 +1,526 @@
+[
+  {
+    "recipe_id": 9,
+    "recipe_name": "인삼 떡갈비",
+    "image_url": "/images/recipes/9.png",
+    "csv_previous_image_url": "/images/recipes/9.png",
+    "ai_generated": true,
+    "sha256": "acfc6023aae0de175a8fdd753bac6bbd18424618b2ba530f6d61ff4c35bbe464",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 9. 인삼 떡갈비. Korean pan-grilled tteokgalbi, TWO elongated boneless rib-shaped ground beef and pork patties, browned exterior with fine bits of zucchini, sweet pumpkin, bell pepper and jujube incorporated INTO patties, pan-sauteed ginseng finely chopped and mixed INSIDE, not whole ginseng roots on top. Patties rest on napa cabbage leaves with cooked sliced button mushrooms under and beside them inside same glass mealprep container. Exactingredients beef100g,pork100g,jujube3,onion30g,garlic20g,pearquarter,zucchinihalf,pumpkinquarter,bellpepper50g,ginseng1root,buttonmushroom5,napaleaves5,lowsodiumsoy,sugar,tofu50g. No bone/no rice/no cheese/no fried egg/no burgerbuns/no parsley/no cherry tomatoes. Not Western hamburger in brown gravy; Korean grilled patties with light soy sheen. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": null,
+    "ingredients": "소고기(100g), 돼지고기(100g), 대추(3알), 양파(30g),\n마늘(20g), 배(1/4개), 애호박(1/2개), 단호박(1/4개),\n파프리카(50g), 인삼(1뿌리), 양송이(5개), 배추잎(5장),\n저염간장(20g), 설탕(20g), 소금(0.2g), 후춧가루(0.01g)\n두부(50g)",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 대추는 돌려 깍아 씨를 제거 하고 곱게\n다진다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 다진 소고기와 돼지고기에 대추와 소금\n후춧가루를 넣고 치댄다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 애호박과 단호박, 파프리카는\n입자있게 썰어 ?에 넣고 잘 치댄다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 양송이는 편으로 썰어 팬에 익히고,\n인삼을 뇌두를 자르고 깨끗이 씻어\n팬에 볶아 잘게 썰어 ?에 넣는다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 재료가 골고루 섞인 떡갈비를 갈비\n모양으로 만든다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 떡갈비를 팬에 굽고, 접시에 배춧잎을\n깔고 익힌 양송이를 올리고 떡갈비를\n담는다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 18,
+    "recipe_name": "오징어 콩순대",
+    "image_url": "/images/recipes/18.png",
+    "csv_previous_image_url": "/images/recipes/18.png",
+    "ai_generated": true,
+    "sha256": "2ed4b143eb6d64b87b2de0943f16eb56179ba938dc7839ec3a5c13c1af6c6a5a",
+    "prompt": null,
+    "edit_prompt": null,
+    "ingredients": "오징어 1마리(220g), 옥수수 30g, 귀리밥 50g, 강낭콩 20g\n당근 20g, 미니파프리카 20g, 피망 20g, 대파 10g, 양파 25g\n카레가루 25g, 흰후추 1g, 다진마늘 5g, 참기름 15g, 밀가루 15g, 레몬즙 15g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 오징어는 내장을 빼서 흐르는 물에 깨끗이\n씻은 후, 다리는 송송 다져주고 레몬즙을\n살짝 뿌려준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 강낭콩은 먼저 삶아준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 피망, 당근, 양파, 대파, 파프리카는 송송\n다져준다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 잘라준 오징어다리는 다진마늘과 살짝\n볶아준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 볼에 귀리밥을 넣고 카레가루를 넣고 모든\n재료를 섞어 소 재료를 만든다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 오징어 안쪽에 밀가루를 묻혀주고 소를 채워\n팬에 구워준다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 19,
+    "recipe_name": "토마토 소고기 장조림",
+    "image_url": "/images/recipes/19.png",
+    "csv_previous_image_url": "/images/recipes/19.png",
+    "ai_generated": true,
+    "sha256": "88a4ade1916acbdabad84ace560662ecde408674c48cb53cf728661768cdee9d",
+    "prompt": null,
+    "edit_prompt": null,
+    "ingredients": "소고기 우둔살 200g, 메추리알 100g, 방울토마토 100g, 마늘 30g, 꽈리고추 50g, 양파 45g\n양념장 : 맛간장 30g, 흰후추 1g, 어간장 15g, 설탕 15g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 소고기는 사방 2cm 정도의 크기로 잘라서\n물에서 80% 정도까지 익혀준 후 냉수에\n깨끗하게 세척해 준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 양파는 먹기 좋게 자르고 물 400g과 함께\n간장 물을 만들어준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 간장 물에 데쳐 놓은 소고기부터 졸여주기\n시작한다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 메추리알을 넣고 함께 졸여준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 방울토마토, 양파, 마늘, 꽈리고추까지 넣고\n마지막으로 졸여준다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 20,
+    "recipe_name": "토마토 소고기찜",
+    "image_url": "/images/recipes/20.png",
+    "csv_previous_image_url": "/images/recipes/20.png",
+    "ai_generated": true,
+    "sha256": "f44964600f8df6a61190347bb746e744d7033d937c676a6467f8a9e9df7348ad",
+    "prompt": null,
+    "edit_prompt": null,
+    "ingredients": "소고기우둔살 200g, 샐러리 40g, 당근 30g, 양파 50g\n화이트와인 25g, 홀토마토 100g, 버터 20g, 레몬 25g, 흰후추 1g, 파슬리가루 2g, 함초소금 1g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 당근, 양파, 샐러리는 사방 2cm 정도로\n잘라준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 레몬은 껍질을 아주 곱게 채 썰어준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 소고기는 사방 3cm 정도로 자르고 흰 후추를\n뿌려준다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 홀토마토는 먹기 좋게 부수어 준 후 볶아준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 팬에 버터를 넣고 소고기부터 볶기 시작하다\n채소를 넣고 볶아준다. 이 때 두꺼운 채소부터\n볶아주는 것이 고기랑 익는 시간이 같아진다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 마지막에 다져 놓은 홀토마토를 넣고 함초소금\n으로 간을 한 후 레몬껍질을 올려서 마무리\n한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 21,
+    "recipe_name": "맛간장 삼치구이",
+    "image_url": "/images/recipes/21.png",
+    "csv_previous_image_url": "/images/recipes/21.png",
+    "ai_generated": true,
+    "sha256": "c39230465574b44d06bc29058156063e76a7c076146e282121111c7b1aedc8f5",
+    "prompt": "Use case: photorealistic-natural. Create ONE standalone MyPrep recipe food photograph for recipe_id 21. 맛간장 삼치구이. Korean grilled Japanese Spanish mackerel (samchi, Scomberomorus niphonius) FILLET, NOT tuna steak, NOT salmon. Two oblong skin-on fish fillet portions, fully cooked white flaky flesh, thin silvery-gray skin along edge, golden-browned surface coated in glossy brown soy-ginger teriyaki glaze, very finely shredded WHITE scallion and thin pale ginger threads on top with a tiny scattering sesame seeds. One rectangular glass mealprep container, no side dishes, no rice, no lemon slices, no vegetables absent from recipe. Ingredients fish200g,ginger,scallion,sesame,butter; glaze soy/gingersyrup/tinycoffee. Recipe title and ingredient list and grilling step specify samchi; source's occasional tuna wording must NOT control photograph. No thick round red tuna medallions. Series styling: landscape4:3, warm ivory stone countertop, subtle olive linen outside glass container, natural upperleft window light, close elevated45degree composition with dish centered and crop-safe, realistic finished homecooked textures, restrained premium editorial colors. No text, watermark, logo, UI, collage, hands or unrelated side dishes.",
+    "edit_prompt": null,
+    "ingredients": "삼치 200g, 생강 50g, 대파 100g, 통깨 1g, 버터 10g\n소스 : 맛간장 30g, 생강청 25g, 커피 1g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 소스 재료를 이용해 맛 간장으로 만든 데리\n야끼소스를 만들어준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 참치는 손질해 수분을 빼준 후 흰 후추로\n밑간을 해준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 생강은 아주 곱게 채 썰어 냉수에 헹군다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 대파도 아주 가늘게 채 썰어서 냉수에 담가\n매운맛을 빼준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 버터를 올린 팬에 삼치를 약불에서 구워준다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 구워진 참치를 소스에 졸여주고 대파채를\n올린다. 삼치에 소스를 뿌리고 생강채를 올려\n완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 22,
+    "recipe_name": "삼겹살 꼬치구이",
+    "image_url": "/images/recipes/22.png",
+    "csv_previous_image_url": "/images/recipes/22.png",
+    "ai_generated": true,
+    "sha256": "f85271632d6c58175f7880adb0c7f84f191a0733a4d4ad902dd423ed2bf920c0",
+    "prompt": "Use case: photorealistic-natural. Create ONE standalone MyPrep recipe food photograph for recipe_id 22. 삼겹살 꼬치구이. Korean grilled pork belly SKEWERS in single rectangular glass mealprep container, 3 short wooden skewers clearly visible supporting browned pork belly pieces with alternating layered lean meat and rendered fat, rosemary garlic oil marinated and grilled. Alongside inside same container grilled white scallion segments and blistered green shishito peppers and cooked cherry tomatoes, plus a small bundle of finely shredded scallion lightly dressed with red chili powder and lemon juice. Exactingredients porkbelly200g,cherrytomato100g,garlicoil,pepper,rosemary,scallion,garlic,shishito; no rice/no beef/no chicken/no cucumber/no sesame garnish/no lemon wedges. Show crisp golden fat and cooked pork, not raw bacon or breaded skewers. Series styling: landscape4:3, warm ivory stone countertop, subtle olive linen outside glass container, natural upperleft window light, close elevated45degree composition with dish centered and crop-safe, realistic finished homecooked textures, restrained premium editorial colors. No text, watermark, logo, UI, collage, hands or unrelated side dishes.",
+    "edit_prompt": null,
+    "ingredients": "삼겹살 200g, 방울토마토 100g, 마늘기름 15g, 후추 1g, 로즈마리 1g, 통후추 2g\n대파 20g, 마늘 10g, 꽈리고추 25g\n대파채 : 대파 25g, 고춧가루 1g, 레몬즙 2g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 삼겹살은 길이로 잘라서 마늘기름, 통후추,\n로즈마리에 마리네이드 해준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 대파는 흰 부분만 잘라 구워주고, 꽈리고추도\n함께 구워준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 대파는 가늘게 채 썰어 물에 담가준다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 물에 담가진 대파를 물기를 빼고 양념해준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 삼겹살을 꼬치에 끼워 굽고 구워진 채소,\n대파채와 함께 완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 23,
+    "recipe_name": "라이스 버거 떡갈비",
+    "image_url": "/images/recipes/23.png",
+    "csv_previous_image_url": "/images/recipes/23.png",
+    "ai_generated": true,
+    "sha256": "3c3fe4470edcd8e29e50a398c5943867406a8f62fa32faa4f24f537df4dba7b0",
+    "prompt": "Use case: photorealistic-natural. Create ONE standalone MyPrep recipe food photograph for recipe_id 23. 라이스 버거 떡갈비. Korean rice burger using cooked rice200g bound with minced enoki, egg, starch and soy; rice shaped into two round compact disks and pan seared golden, visible rice grains. A single burger with the two rice disks as top and bottom enclosing ONE grilled dark brown tteokgalbi patty made from minced beef50g+pork50g with minced onion/scallion. Tomato geotjeori salad beside burger inside SAME clear glass mealprep container: ripe red tomato wedges, green minari waterdropwort stems/leaves, tiny green and red chili rings, light soy dressing. No wheat bun/no bread/no sesame bun/no lettuce/no cheese/no fried egg/no ketchup/no frenchfries. Close 45degree view so grainy rice bun and patty distinct. Ingredients beyond pictured mixed into patty and rice, no extra decorative garnish. Series styling: landscape4:3, warm ivory stone countertop, subtle olive linen outside glass container, natural upperleft window light, close elevated45degree composition with dish centered and crop-safe, realistic finished homecooked textures, restrained premium editorial colors. No text, watermark, logo, UI, collage, hands or unrelated side dishes.",
+    "edit_prompt": null,
+    "ingredients": "라이스버거 : 밥 200g, 맛간장 15g, 전분가루 15g, 팽이버섯 20g, 흰후추 1g, 달걀 60g\n떡갈비 : 다진소고기 50g, 다진돼지고기 50g, 다진양파 30g, 다진쪽파 15g, 맛간장 10g, 후추 1g\n토마토겉절이 : 토마토 80g, 미나리 20g, 맛간장 5g, 청고추 15g, 홍고추 15g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 팽이버섯을 송송 다진 후 라이스버거 재료로\n라이스버거를 만들어준다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 만들어준 버거는 팬에 구워준다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 토마토와 미나리를 먹기 좋게 잘라서 겉절이를\n만들어준다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 떡갈비 재료로 떡 갈비를 만들어준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 만들어진 떡갈비를 구워준다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 접시에 토마토 겉절이를 담고 라이스버거와\n떡갈비를 올려 완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 24,
+    "recipe_name": "누룽닭",
+    "image_url": "/images/recipes/24.png",
+    "csv_previous_image_url": "/images/recipes/24.png",
+    "ai_generated": true,
+    "sha256": "46876eb579a607ed35834b17d908202fbc7b06e6525b7b35450f7414f3c5b35a",
+    "prompt": "Use case: photorealistic-natural. Create ONE standalone MyPrep recipe food photograph for recipe_id 24. 누룽닭. Korean chicken roulade and seafood scorched-rice dish, not whole roast chicken, not chicken fried rice. In one rectangular clear glass mealprep container show thin poached chicken breast rolled around fine strips spinach, carrot, onion, celery, bell pepper and oyster mushroom, sliced into 3 or4 round cross-sections with fully cooked WHITE chicken surrounding vegetables. A light glossy pale tan soy chicken-stock starch gravy contains a FEW small blanched shrimp and small baby webfoot octopus, halved bokchoy and remaining julienned vegetables. Broken irregular golden puffed deepfried scorched-rice CRACKERS along side and partly in gravy, distinct crisp rice sheets, no loose mound of cooked rice. Exact ingredients chicken120g,spinach,carrot,onion,celery,bellpepper,oystermushroom,babyoctopus30g,shrimp20g,bokchoy20g,nurungji50g,stock,soy,starch,garlic. No tomato,no redchili,no cheese,no rawchicken. Series styling: landscape4:3, warm ivory stone countertop, subtle olive linen outside glass container, natural upperleft window light, close elevated45degree composition with dish centered and crop-safe, realistic finished homecooked textures, restrained premium editorial colors. No text, watermark, logo, UI, collage, hands or unrelated side dishes.",
+    "edit_prompt": null,
+    "ingredients": "닭가슴살(120g), 생강즙(5g), 정종(10g), 시금치(20g)\n당근(20g), 양파(20g), 샐러리(20g), 파프리카(20g)\n느타리(20g), 주꾸미(30g), 새우(20g), 청경채(20g)\n누룽지(50g), 튀김기름(200g), 육수(200g), 저염간장(10g)\n녹말가루(10g), 마늘(10g), 소금(0.2g), 후춧가루(0.1g)",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 닭은 포를 떠서 생강즙과 정종을 섞어\n발라 놓는다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 시금치는 살짝 데쳐 썰고, 당근, 양파,\n샐러리, 파프리카는 약 6Cm 길이로\n채를 썰어 절반은 닭고기말이에 사용\n하고, 절반은 곁들임채소로 사용한다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 느타리는 끓는 물에 소금을 넣고 데쳐\n손으로 찢어놓고, 포를 뜬 닭가슴살에\n느타리와 썰어 놓은 채소를 넣어 말아\n주고, 육수를 끓여서 말아놓은 닭을\n넣고 익혀낸다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 주꾸미와 새우는 끓는 물에 살짝 데치고,\n청경채는 반으로 썰어 살짝 데쳐 준비\n한다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 튀김기름 온도가 180℃ 정도 되면\n누룽지를 넣고 튀겨 기름을 밭쳐 놓는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 닭을 넣은 육수(③)에 간장과 녹말,\n마늘, 소금, 후춧가루를 넣고 끓이다가,\n곁들임채소로 남겨 놓은 채소(②)와\n데쳐 놓은 해물 및 청경채를 넣고 한 번 더\n끓인 뒤 튀겨진 누룽지를 넣어 완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 64,
+    "recipe_name": "해물볶음밥",
+    "image_url": "/images/recipes/64.png",
+    "csv_previous_image_url": "/images/recipes/64.png",
+    "ai_generated": true,
+    "sha256": "6c1008562f001ca1552377aa1a4706b2eb61b64b9a11507fe81b08c02edb7f6e",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 64. 해물볶음밥. Korean seafood fried rice: cooked individual rice grains with scrambled egg, SMALL chopped cooked octopus and webfoot octopus tentacle pieces and small peeled shrimp, tiny diced asparagus and king oyster mushroom. Mostly pale ivory rice flecked yellowegg, lightly stirfried, not all red rice. A SMALL distinct dollop red stirfried gochujang relish made from finely chopped radish and burdock and minari sits at one side INSIDE same clear glass mealprepcontainer, not separate dip bowl, not mixed into all rice. Recipe uses rice100g,asparagus5g,kingoystermushroom10g,egg40g,octopus20g,shrimp20g,babyoctopus15g,radish20g,burdock10g,minari5g,oil/gochujang/sesameoil. No mussels/no clams/no crab/no squid rings/no carrots/no peas/no corn/no whole fried egg/no unrelated garnish. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": null,
+    "ingredients": "볶음밥 쌀(100g), 아스파라거스(5g), 새송이버섯(10g), 달걀(40g)\n문어(20g), 새우살(20g), 주꾸미(15g)\n미나리볶음고추장 무(20g), 우엉(10g), 미나리(5g),",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 쌀은 씻어서 체에 건져 1시간 이상\n불린 후 동량의 물을 부어 밥을\n짓는다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 아스파라거스, 새송이버섯은 작게\n깍둑 썰고, 무와 우엉, 미나리는\n다진다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 식용유(10g)를 두른 팬을 중간 불로\n달궈 달걀을 넣고 스크램블로\n볶는다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 문어, 새우살, 주꾸미는 끓는 물에\n살짝 데쳐 작게 자른다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 식용유(15g)를 두른 팬을 중간 불로\n달궈 밥을 넣어 볶다가 문어, 새우살,\n주꾸미, 스크램블 에그를 넣고 조금\n더 볶는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 무와 우엉에 고추장과 참기름,\n물(40g)을 넣고 묽게 졸인 후 불을\n끄고 미나리를 넣고 섞어\n미나리볶음고추장을 만들어 밥에\n곁들여 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 68,
+    "recipe_name": "참치비빔밥롤",
+    "image_url": "/images/recipes/68.png",
+    "csv_previous_image_url": "/images/recipes/68.png",
+    "ai_generated": true,
+    "sha256": "9a9e39ee52f19114e6063690c0af95a32d216b3294ae0a5712974bc6c2136a84",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 68. 참치비빔밥롤. Distinct Korean tuna bibimbap rice roll, SIX clean cross-section pieces in same rectangular clear glass mealprepcontainer. Layer construction CRITICAL: outside is a thin pale yellow EGG OMELETTE wrapper embedded with thin zucchini, carrot and eggplant slivers; inside omelette is rice cooked with green peas; inside rice is dark NORI seaweed; at center is one small seared tuna core, pink interior with browned edges, NOT canned tuna mayo. Exterior mostly egg, NOT exterior black nori. Thin roll pieces clear concentric layers. A small amount smooth tomato-chili sauce beside rolls and a small kale portion with tiny chopped apple dressing inside samecontainer. Exactingredients rice60g,peas30g,egg80g,zucchini15g,carrot15g,eggplant15g,tuna25g,nori2g,kale3g; apple vinegar rosemary honey dressing; tomato50g chili5g blended and strained sauce. No sushi ginger/no wasabi/no cucumber/no avocado/no mayonnaise/no sesame garnish. Food only no raw fish slab at side. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": null,
+    "ingredients": "재료 멥쌀(60g), 완두콩(30g), 달걀(80g), 주키니호박(15g)\n당근(15g), 가지(15g), 참치(25g), 김밥용 김(2g), 케일(3g)\n참치밑간 후춧가루(3g), 올리브유(5g)\n사과드레싱 식초(3g), 굵게 다진 사과(8g), 로즈마리(2g), 꿀(5g)\n토마토소스 토마토(50g), 고추(5g)",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 쌀을 물에 불린 뒤 완두콩을 함께\n넣고 밥을 짓는다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 달걀을 풀어 체에 내린 뒤 지단을\n부치면서 반 정도 익었을 때 그 위에\n얇게 썬 주키니호박, 당근, 가지를\n올려 익힌다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 참치를 참치밑간에 재운 뒤 겉만\n살짝 익힌다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 김에 밥을 올리고, 뒤집어 참치를\n올려 만 뒤 그 위에 지단을 올려\n한 번 더 만다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 사과드레싱을 만들고,\n토마토소스 재료를 간 뒤 체에\n거른다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 참치비빔밥롤을 담은 뒤\n토마토소스를 곁들이고, 케일에\n사과드레싱을 뿌려 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 195,
+    "recipe_name": "미니 함박스테이크",
+    "image_url": "/images/recipes/195.png",
+    "csv_previous_image_url": "NULL",
+    "ai_generated": true,
+    "sha256": "2e04e5888cffc4bf1f97b3b00f8b0ab6be23b0bd6590c5875f440308dcf98b8b",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 195. 미니 함박스테이크. Three SMALL fully cooked pan-seared ground beef and pork oval hamburger steaks, brown glossy pear-puree LOW-SODIUM SOY sauce spooned on tops, with peeled pan-roasted golden sweet-pumpkin slices beside them INSIDE same glass mealprepcontainer. Patties have finely minced onion, garlic, jujube, napa cabbage, bell pepper, king oyster mushroom and carrot blended into meat, tiny colored flecks only, fully cooked interior. Exactingredients beef100g,pork100g,jujube2,onion50g,garlic10g,kingoystermushroom1,bellpepper50g,napaleaf1,pumpkinquarter,carrot20g,pearquarter,lowsodiumsoy30g,sugar20g. Sauce is pear/soy/sugar, NOT tomato ketchup or wine demi-glace. No fried egg/no cheese/no rice/no broccoli/no peas/no mashed potato/no buns/no decorative herbs. Distinguish mini Western-style oval patties with pumpkin from elongated Korean tteokgalbi. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": "Edit this recipe photograph for MyPrep recipe195 미니 함박스테이크. Change ONLY the pumpkin wedges at right: recipe explicitly peels the sweet pumpkin before pan-roasting. REMOVE all dark green rind/skin edging from every pumpkin piece and replace those edges with natural golden orange peeled cooked pumpkin flesh. Preserve the pumpkin positions and pan-seared marks. Keep the three patties, pear soy sauce, glass container, lighting, countertop, linen, camera angle and entire rest of image exactly unchanged. No added ingredients, no text or watermark.",
+    "ingredients": "소고기(100g), 돼지고기(100g), 대추(2알), 양파(50g),\n마늘(10g), 새송이버섯(1개), 파프리카(50g), 배춧잎(1장),\n단호박(1/4개), 당근(20g), 소금(0.3g), 후춧가루(0.02g),\n배(1/4개), 저염간장(30g), 설탕(20g)",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 대추는 돌려 깎아 씨를 제거하고 곱게\n다지고 팬에 볶는다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 소고기, 돼지고기, 양파 및 마늘을\n다진다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 배춧잎, 파프리카, 새송이버섯, 당근은\n입자있게 다진다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 다진 소고기, 돼지고기, 양파, 마늘,\n대추, 배춧잎, 파프리카, 새송이버섯,\n당근 및 양파에 소금, 후춧가루를 섞어\n잘 치대어 스테이크 모양으로 만든다"
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 팬에 기름을 살짝 두르고, 스테이크\n고기를 충분히 익혀 접시에 담고,\n단호박은 껍질을 벗겨 팬에 구워\n담는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 배는 갈아 저염간장과 설탕을 넣고 잘\n저어 소스를 만들고 익혀 놓은\n스테이크에 올려 완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 258,
+    "recipe_name": "꽃게 바지락찌개",
+    "image_url": "/images/recipes/258.png",
+    "csv_previous_image_url": "NULL",
+    "ai_generated": true,
+    "sha256": "e97a79e5bc08e2719357a8738bb9caf464e8d0730a170de0d40d0f8715505fba",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 258. 꽃게 바지락찌개. Korean swimming-crab and Manila-clam stew in a deep rectangular clear glass mealprepcontainer. Abundant mildly spicy red-orange broth with ONE SMALL swimming crab shell/claw cut segment, two SMALL opened Manila clams with patterned small shells, thin flat white radish slices, translucent square onion, pale green halfmoon zucchini, trimmed bean sprout stems (heads and roots removed), diagonal scallion. Modest seafood proportion, vegetable/broth forward; no giant whole crab piled over top. Broth anchovy+kelp stock seasoned gochugaru,doenjang,gochujang,soupsoy. No mussels/no shrimp/no tofu/no potato/no tomato/no egg/no noodle/no cilantro/no rice. This is 꽃게 바지락찌개 not cioppino or generic clam pasta. Natural steamed cooked seafood. Actualsource quantities unusually small, do not claim exact portion reproduction. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": null,
+    "ingredients": "꽃게 8.2g, 바지락 4g, 조선무 11.3g, 깐양파 5g, 애호박 9.2g, 두절콩나물 5.3g, 국멸치 1.3g, 건다시마 0.3g, 깐대파 2g, 국간장 1.4g, 고춧가루 0.6g, 된장 0.5g, 고추장 0.6g, 물 300ml",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 국멸치, 건다시마로 육수를 낸다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 꽃게는 먹기 좋은 크기로 손질하고, 바지락은 해감하여 준비한다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 무는 나박썰기, 양파는 사각썰기, 애호박은 반달썰기, 파는 어슷썰기 한다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 콩나물은 거두절미 한다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 육수에 무, 꽃게, 바지락을 넣고 한소끔 끓인다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 콩나물, 양파, 애호박 대파를 넣고 끓이다 간을 맞춰 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 336,
+    "recipe_name": "알파벳 스프",
+    "image_url": "/images/recipes/336.png",
+    "csv_previous_image_url": "NULL",
+    "ai_generated": true,
+    "sha256": "232132033cd93e298d3d8a3af783b39863958fb85269a4d997c31ce6f74dc730",
+    "prompt": "Use case: photorealistic-natural. Create ONE standalone MyPrep recipe food photograph for recipe_id 336. 알파벳 스프. Clear light GOLDEN chicken BROTH soup with real tiny cooked alphabet-shaped PASTA letters A B C D O and other assorted letters visibly distributed in broth. Visible small 1cm cooked carrot cubes, finely diced pale onion and lightgreen celery, tiny garlic, minimal blackpepper; NO tomato sauce, NO red broth, NO cream, NO visible chicken chunks, NO peas, NO corn, NO beans, NO unrelated garnish. Exactrecipe onion14g,celery7g,carrot7g,garlic1g,oil1g,chickenstock150g,alphabetpasta20g,bayleaf,saltpepper; vegetables sweated without browning then broth simmered then pasta cooked10min. Modest density of pasta in abundant clear broth. A deep roundedrectangular clear glass mealprep container. Letters are pasta only, no printed words or text overlays. Series styling: landscape4:3, warm ivory stone countertop, subtle olive linen outside glass container, natural upperleft window light, close elevated45degree composition with dish centered and crop-safe, realistic finished homecooked textures, restrained premium editorial colors. No text, watermark, logo, UI, collage, hands or unrelated side dishes.",
+    "edit_prompt": null,
+    "ingredients": "양파 1cm 정사각형 14g, 샐러리 1cm 정사각형 7g, 당근 1cm 정사각형 7g, 마늘다진것 1g, 식용유 1g, 닭육수 150g, 후추적당량, 소금적당량, 월계수잎, 알파벳파스타 20g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 냄비에 기름을 두르고 중간불로 열을 가열한다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 1에 양파, 셀러리, 당근을 넣고 색이 나지 않도록 부드러워 질 때까지 볶는다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 야채가 익을 때 쯤 마늘을 넣고 볶는다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 3에 닭육수, 후추, 월계수잎을 넣고 끓인다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 중간불로 줄이고 35분 정도 은근하게 끓인다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 여기에 알파벳 파스타를 넣고 약 10분간 저어주며 끓인다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  },
+  {
+    "recipe_id": 364,
+    "recipe_name": "매실장아찌와 과매기구이",
+    "image_url": "/images/recipes/364.png",
+    "csv_previous_image_url": "NULL",
+    "ai_generated": true,
+    "sha256": "6a0ebafb9757b4241e01a82b263ca44f34373800999ad16347e98a5c9900fd97",
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 364. 매실장아찌와 과매기구이. Korean lightly grilled GWAMEGI, semi-dried Pacific saury or herring strips: long narrow flattened fish sections with dark silvery skin edge and firm amber-brown semidried flesh, lightly pan-seared with glossy reddish-brown GOCHUJANG glaze. Arrange 4-5 slender fish strips in same clear glass mealprepcontainer. TOP with a modest cluster of thin julienned Korean pickled GREEN PLUM (maesil-jangajji), oliveyellow-green curved crunchy slivers, NOT cucumber/not scallion/not whole plums; tiny sesame scatter. Exactrecipe gwamegi60g,pickledplum15g,onion,ginger,garlic,gochujang,choppedscallion,soy,plumsyrup,chilipowder,tiny sesame,pepper. Remove tails before grilling, no fish heads, no large mackerel steaks, no salmon, no rice, no lettuce wraps, no lemon wedges, no unrelated garnish. Glaze ginger/garlic/gochujang, plum strips clearly distinct on top. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "edit_prompt": null,
+    "ingredients": "과메기 60g, 매실장아찌 15g, 양파 5g, 다진 생강 1g, 마늘 1g 고추장 10g, 양파 5g, 다진 마늘 3g, 다진 파 3g, 간장 2g, 매실액 2g, 고춧가루 1g, 물 15g, 통깨 0.1g, 후춧가루 0.1g",
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "1. 과메기는 꼬리를 잘라낸다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 다진 생강과 마늘즙을 내어 손질한 과메기 위에 뿌린다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 고추장, 다진 마늘, 다진 파, 매실액, 고춧가루, 후춧가루, 물을 섞어 양념장을 만든다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 매실장아찌는 채썬다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 팬에 과메기를 놓고 고추장양념을 발라가며 살짝 굽는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 매실장아찌를 구운 과메기위에 올려 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조. 양념 성분·정확한 배합·실제 조리 결과는 사진으로 검증 불가."
+  }
+]

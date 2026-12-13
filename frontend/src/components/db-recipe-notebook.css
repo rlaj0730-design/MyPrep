@@ -1,0 +1,48 @@
+/* 기존 RecipeNotebook의 클래스와 원본 CSS를 사용한다. DB 전용 연결 부분만 보완한다. */
+.app-shell:has(.db-recipe-notebook) > .site-header { display: none; }
+.app-shell .db-recipe-notebook { width: 100%; min-width: 0; padding-top: 0; }
+.app-shell .db-recipe-notebook > .db-notebook-bar {
+  margin: -21px -20px 21px;
+  width: calc(100% + 40px);
+  max-width: none;
+  box-sizing: border-box;
+}
+.app-shell .db-notebook-bar .header-inner { justify-content: flex-start; }
+.app-shell .db-notebook-bar .app-screen-title b { white-space: nowrap; }
+.app-shell .db-recipe-notebook .mp-recipe-intro > img.is-placeholder {
+  object-fit: contain;
+  background: #f1f0e8;
+}
+.app-shell .db-recipe-notebook .db-notebook-facts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-width: 0; }
+.app-shell .db-recipe-notebook .db-notebook-facts > span { display: inline-flex; align-items: center; gap: 5px; }
+.app-shell .db-recipe-notebook .mp-recipe-meta { justify-content: space-between; }
+.app-shell .db-recipe-notebook .db-notebook-favorite { flex: 0 0 auto; margin-inline-start: auto; }
+.app-shell .db-recipe-notebook .db-notebook-favorite .db-favorite-button,
+.app-shell .db-recipe-notebook .db-notebook-favorite .db-favorite-login {
+  display: inline-flex; align-items: center; gap: 7px;
+  border: 0; padding: 8px 0 8px 8px; background: transparent; font-size: 12px;
+}
+.app-shell .db-recipe-notebook .db-notebook-favorite svg { width: 24px; height: 24px; }
+.app-shell .db-recipe-notebook .db-notebook-favorite button[aria-pressed="true"] { color: #e03246; }
+.app-shell .db-recipe-notebook .db-notebook-summary { white-space: pre-line; }
+.app-shell .db-recipe-notebook .mp-page-dots { max-width: 100%; overflow-x: auto; }
+.app-shell .db-recipe-notebook .mp-page-controls { flex-wrap: wrap; }
+.app-shell .db-recipe-notebook .mp-page-dots > button { flex-shrink: 0; }
+html[data-theme="dark"] .app-shell .db-recipe-notebook .mp-recipe-intro > img.is-placeholder { background: #30382e; }
+
+/* 원본의 직접 자식 메타 대신 DB 래퍼를 사용하므로 전체 폭과 정렬을 명시한다. */
+.app-shell .db-recipe-notebook > .db-notebook-bar { height: 64px; min-height: 64px; }
+.app-shell .db-recipe-notebook .mp-recipe-intro { align-items: stretch; text-align: left; }
+.app-shell .db-recipe-notebook .db-notebook-intro-copy {
+  width: 100%; min-width: 0; padding: 0 13px; text-align: left;
+}
+.app-shell .db-recipe-notebook .db-notebook-intro-copy > h1 { text-align: left; }
+.app-shell .db-recipe-notebook .db-notebook-intro-copy > .db-notebook-summary {
+  min-height: 25.2px; margin: 0; line-height: 1.8;
+}
+.app-shell .db-recipe-notebook .mp-recipe-meta { width: 100%; flex-wrap: nowrap; }
+.app-shell .db-recipe-notebook .db-notebook-facts { flex: 1 1 auto; }
+.app-shell .db-recipe-notebook .db-notebook-favorite { margin-inline-start: auto; }
+.app-shell .db-recipe-notebook .mp-cook-room-heading > .db-notebook-tools-space {
+  display: block; min-height: 20.4px; margin: 0;
+}

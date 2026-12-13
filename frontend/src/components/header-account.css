@@ -1,0 +1,16 @@
+/* Home header: search and account share the available width. */
+.app-page-home .header-inner { gap: 10px; }
+.app-page-home .header-inner > .logo { flex: 0 0 auto; }
+.app-page-home .app-header-tools { display: flex; align-items: center; gap: 8px; flex: 1 1 0; min-width: 0; max-width: 300px; margin-left: auto; }
+.app-page-home .app-header-tools .app-search-pill { flex: 1 1 0; min-width: 0; width: auto; }
+.app-page-home .app-header-tools .app-search-pill svg { flex-shrink: 0; }
+.app-page-home .app-header-tools .app-header-account { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: auto; min-width: 58px; height: 40px; padding: 0 12px; border: 1px solid #315643; border-radius: 999px; background: #315643; color: #fffdf7; font: inherit; font-size: 12px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.app-header-account:focus-visible { outline: 2px solid #b17a40; outline-offset: 3px; }
+.app-header-account:hover { filter: brightness(1.08); }
+[data-theme="dark"] .app-page-home .app-header-tools .app-header-account { background: #bdd1ad; border-color: #bdd1ad; color: #20392d; }
+@media(max-width: 380px) {
+  .app-page-home .header-inner { gap: 7px; padding-left: 12px; padding-right: 12px; }
+  .app-page-home .app-header-tools { gap: 6px; }
+  .app-page-home .app-header-tools .app-search-pill { padding-left: 9px; padding-right: 9px; gap: 5px; }
+  .app-page-home .app-header-tools .app-header-account { padding: 0 10px; min-width: 54px; }
+}

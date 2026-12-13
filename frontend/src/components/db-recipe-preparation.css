@@ -1,0 +1,70 @@
+html .app-shell .db-preparation .mp-prep-summary {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  column-gap: 20px;
+  row-gap: 0;
+  padding: 0 0 26px;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+html .app-shell .db-preparation .mp-prep-summary > h2,
+html .app-shell .db-preparation .mp-prep-summary > p { grid-column: 1 / -1; margin: 0; }
+html .app-shell .db-preparation .mp-prep-summary > h2 { margin: 0 0 10px; font-size: 24px; line-height: 1.4; }
+html .app-shell .db-preparation .mp-prep-summary > p:not(.mp-cost-notice) { font-size: 13px; line-height: 1.8; margin: 0 0 24px; }
+html .app-shell .db-preparation .mp-serving-label { grid-column: 1; margin: 0; font-size: 12px; }
+html .app-shell .db-preparation .mp-serving-stepper { grid-column: 1; grid-row: 4; margin: 26px 0; width: 100%; height: 50px; }
+html .app-shell .db-preparation .mp-prep-cost { grid-column: 2; grid-row: 3 / 6; min-width: 0; padding: 4px 0 0 18px; border-left: 1px solid var(--line); margin: 0; }
+html .app-shell .db-preparation .mp-prep-cost > span { font-size: 13px; line-height: 1.6; }
+html .app-shell .db-preparation .mp-prep-cost > b { display: block; font-size: 28px; line-height: 1.4; margin: 14px 0 12px; overflow-wrap: anywhere; }
+html .app-shell .db-preparation .mp-cost-breakdown { margin: 16px 0 10px; padding-top: 12px; }
+html .app-shell .db-preparation .mp-cost-breakdown > span { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; font-size: 12px; }
+html .app-shell .db-preparation .mp-cost-notice { margin-top: 22px; font-size: 11px; line-height: 1.75; }
+html .app-shell .db-preparation .mp-ingredients-heading { align-items: flex-start; }
+html .app-shell .db-preparation .mp-ingredients-heading > div { min-width: 0; flex: 1; }
+html .app-shell .db-preparation .mp-ingredients-heading > span { flex-shrink: 0; font-size: 12px; white-space: nowrap; }
+html .app-shell .db-preparation .mp-ingredient-row,
+html .app-shell .db-preparation .mp-ingredient-table-head { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.9fr) minmax(0,1fr); }
+html .app-shell .db-preparation .mp-ingredient-row > span { min-width: 0; overflow-wrap: anywhere; }
+html .app-shell .db-preparation .mp-ingredient-row > span:first-child { display: flex; align-items: flex-start; gap: 10px; }
+html .app-shell .db-preparation .mp-ingredient-row > span:first-child > span { min-width: 0; }
+html .app-shell .db-preparation .mp-ingredient-row input[type=checkbox] { margin: 4px 0 0; flex: 0 0 20px; accent-color: #315c46; }
+html .app-shell .db-preparation .mp-ingredient-row small { display: block; margin-top: 5px; font-size: 12px; line-height: 1.6; }
+html .app-shell .db-preparation .mp-ingredient-row > span:last-child { text-align: right; }
+html .app-shell .db-preparation .mp-ingredient-row.is-checked { opacity: .7; }
+html .app-shell .db-preparation .db-prep-note { padding: 14px 16px; margin: 18px 0 0; border: 1px solid var(--line); border-radius: 12px; font-size: 13px; line-height: 1.75; }
+html .app-shell .db-preparation .db-prep-error { padding: 16px; border: 1px solid var(--line); border-radius: 12px; }
+html .app-shell .db-preparation .db-prep-error button { min-height: 44px; padding: 8px 14px; font-size: 14px; }
+@media (max-width: 350px) {
+  html .app-shell .db-preparation .mp-prep-summary { column-gap: 12px; }
+  html .app-shell .db-preparation .mp-prep-cost { padding-left: 12px; }
+  html .app-shell .db-preparation .mp-ingredient-row > span:first-child { gap: 6px; }
+}
+
+html .app-shell .db-preparation .mp-prep-cost > small { display: block; font-size: 11px; line-height: 1.7; }
+html .app-shell .db-preparation .mp-cost-breakdown { margin: 20px 0 0; padding-top: 16px; gap: 12px; }
+html .app-shell .db-preparation .db-prep-error { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; border: 0; border-radius: 0; padding: 0; }
+html .app-shell .db-preparation .db-prep-error > p { flex: 1 1 220px; margin: 0; font-size: 13px; line-height: 1.7; }
+html .app-shell .db-preparation .db-prep-error button { flex: 0 0 auto; border: 1px solid var(--line); border-radius: 8px; color: inherit; background: transparent; }
+
+html .app-shell .db-preparation .mp-serving-help { grid-column: 1; grid-row: 5; align-self: end; margin: 0; font-size: 12px; line-height: 1.6; }
+html .app-shell .db-preparation .db-prep-disclosure { grid-column: 1 / -1; display: block; margin: 22px 0 0; }
+html .app-shell .db-preparation .db-prep-disclosure p { margin: 6px 0 0; font-size: 12px; line-height: 1.7; }
+html .app-shell .db-preparation .db-prep-disclosure details { margin-top: 6px; }
+html .app-shell .db-preparation .db-prep-disclosure summary { width: fit-content; font-size: 12px; cursor: pointer; }
+html .app-shell .db-preparation .db-prep-estimate-tag { display: inline-block; padding: 3px 9px; border: 1px solid var(--line); border-radius: 20px; font-size: 12px; font-weight: 500; }
+html .app-shell .db-preparation .mp-ingredient-table-head { grid-template-columns: minmax(0,1.35fr) minmax(0,1.05fr) minmax(0,.9fr); padding: 12px 4px; font-size: 12px; }
+html .app-shell .db-preparation .mp-ingredient-row { grid-template-columns: minmax(0,1.35fr) minmax(0,1.05fr) minmax(0,.9fr); padding: 18px 4px; column-gap: 10px; align-items: center; min-height: 84px; font-size: 14px; }
+html .app-shell .db-preparation .mp-ingredient-row b { display: block; font-size: 16px; line-height: 1.5; }
+html .app-shell .db-preparation .mp-ingredient-row small { font-size: 12px; line-height: 1.55; }
+html .app-shell .db-preparation .mp-ingredient-row .db-prep-required { display: inline-block; margin-top: 7px; padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, currentColor 7%, transparent); font-size: 12px; }
+html .app-shell .db-preparation .mp-ingredient-row > span:nth-child(2) { font-size: 14px; }
+html .app-shell .db-preparation .db-prep-row-cost { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+html .app-shell .db-preparation .db-prep-row-cost small { white-space: normal; font-weight: 400; }
+html .app-shell .db-preparation .mp-ingredient-row.is-checked { opacity: 1; }
+html .app-shell .db-preparation .mp-ingredient-row.is-checked .db-prep-row-cost { font-size: 13px; font-weight: 400; }
+@media (max-width: 380px) {
+  html .app-shell .db-preparation .mp-ingredient-row { column-gap: 6px; }
+  html .app-shell .db-preparation .mp-ingredient-row > span:first-child { gap: 7px; }
+  html .app-shell .db-preparation .mp-ingredient-row b { font-size: 15px; }
+  html .app-shell .db-preparation .db-prep-row-cost { font-size: 14px; }
+}

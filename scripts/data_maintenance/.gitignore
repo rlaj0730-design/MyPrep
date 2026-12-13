@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*connection*.json
+*credentials*
+source_cache/
+reports/
+backups/
+minimal_backup/
+*.log
+target_rows.json
+restore_existing_rows.sql
+result.json
+repair_failure.json

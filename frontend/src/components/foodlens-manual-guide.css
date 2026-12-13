@@ -1,0 +1,8 @@
+/* 직접 입력 카드와 안내창은 원본 사이트의 ic-* 구조와 스타일을 사용한다. */
+.app-shell .fl-manual-entry{width:100%;min-width:0}
+.app-shell .fl-manual-entry .ic-correction>input{box-sizing:border-box;min-width:0}
+.app-shell .fl-manual-entry .ic-primary:disabled{opacity:.45;cursor:default}
+.app-shell .fl-manual-entry .ic-text-back:disabled{opacity:.5;cursor:default}
+.app-shell .fl-guide-dialog{margin:auto}
+.app-shell .fl-guide-dialog .ic-guide-content{box-sizing:border-box}
+@media(prefers-reduced-motion:reduce){.app-shell .fl-manual-entry *{scroll-behavior:auto}}

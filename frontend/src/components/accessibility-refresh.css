@@ -1,0 +1,302 @@
+/* Glass surfaces only: labels and icons stay fully opaque. */
+.app-shell .ic-entry-actions>button,.app-shell .ic-entry-actions>button:first-child,.app-shell .ic-entry-actions>.ic-camera-action{min-height:126px;padding:16px 5px 14px;transform:none;background:rgba(255,254,249,.36);color:#315740;border:1px solid #d3ddc9;border-radius:21px;box-shadow:inset 0 1px 0 #ffffff80;backdrop-filter:blur(8px)}
+.app-shell .ic-entry-actions>button>span,.app-shell .ic-entry-actions>.ic-camera-action>span{width:45px;height:45px;border-radius:50%;background:rgba(231,237,222,.6);color:#315740}
+.app-shell .ic-entry-actions>button :is(b,svg){color:#315740;opacity:1}
+.app-shell .ic-entry-actions>button small{color:#5b765e;opacity:1}
+.app-shell .ic-entry-actions>.ic-camera-action svg{width:27px;height:27px}
+.app-shell .ic-entry-actions>button:hover{background:rgba(255,254,249,.58);border-color:#9db28f}
+.app-shell .ic-camera-core{filter:drop-shadow(0 5px 6px #244d3a24);stroke-width:2.4}
+.ic-produce{animation:none;translate:none;scale:none;opacity:1;will-change:auto}
+.ic-produce-vortex{transform-box:view-box;transform-origin:170px 122px;animation:produce-vortex 5.4s linear infinite;will-change:transform,opacity}
+@keyframes produce-vortex{0%{transform:rotate(0deg) scale(1);opacity:1;animation-timing-function:cubic-bezier(.35,0,.25,1)}60%,84%{transform:rotate(190deg) scale(.48);opacity:1}90%{transform:rotate(190deg) scale(.48);opacity:0}91%{transform:rotate(0deg) scale(1);opacity:0}100%{transform:rotate(0deg) scale(1);opacity:1}}
+.app-shell .ic-camera-core circle:first-of-type{animation:lens-glow 5.4s ease-in-out infinite}
+@keyframes lens-glow{55%,76%{fill:#bdd4b1;stroke:#315740}0%,90%,100%{fill:transparent}}
+.app-shell .app-cuisine-icon{border-radius:24px;background:linear-gradient(145deg,#f1f3e8,#e1e7d7);width:76px;height:76px;overflow:visible}
+.app-shell .app-cuisine-icon.cuisine-중식{background:linear-gradient(145deg,#f9eee0,#eee0ca)}
+.app-shell .app-cuisine-icon.cuisine-일식{background:linear-gradient(145deg,#f7eae4,#edd8cf)}
+.app-shell .app-cuisine-icon.cuisine-양식{background:linear-gradient(145deg,#f5f0df,#e9e2cd)}
+.app-shell .app-cuisine-icon.cuisine-아시안{background:linear-gradient(145deg,#eaf1e9,#dbe8de)}
+.app-shell .app-cuisine-icon .cuisine-food-art{width:100%;height:100%}
+.app-shell .app-cuisine-grid{gap:12px}
+@media(max-width:380px){.app-shell .app-cuisine-icon{width:60px;height:60px;border-radius:20px}.app-shell .app-cuisine-grid{gap:8px}}
+/* Explicit dark surfaces and foregrounds: never inherit light-on-light text. */
+html[data-theme=dark]{--bg:#17211c;--paper:#243229;--ink:#edf2e8;--green:#b8d4b1;--soft:#2b3a2f;--muted:#bbc9b6;--line:#4d614f;--orange:#efb08a;color-scheme:dark}
+html[data-theme=dark] body,html[data-theme=dark] .app-shell{color:#edf2e8;background:#17211c!important}
+html[data-theme=dark] .app-shell :is(h1,h2,h3,h4,b,strong,label,legend){color:#edf2e8}
+html[data-theme=dark] .app-shell :is(p,small,.eyebrow,.muted,.recipe-meta,.mp-catalog-toolbar,.ic-time,.mp-recipe-breadcrumb){color:#bbc9b6}
+html[data-theme=dark] .app-shell :is(button,a){color:#e4eddd}
+html[data-theme=dark] .app-shell :is(input,textarea,select){background:#1b2921;color:#edf2e8;border-color:#66795f}
+html[data-theme=dark] .app-shell ::placeholder{color:#b3c1ad;opacity:1}
+html[data-theme=dark] .app-shell :is(.my-dashboard,.my-detail,.my-group,.my-profile,.my-link-list,.my-link-list>button,.app-theme-settings,.recipe-card,.recipe-body,.ic-result,.ic-confirm-card,.ic-correction,.ic-recognition,.ic-empty,.ic-guide-dialog,.mp-book-amounts,.mp-book-note,.mp-book-page,.mp-book-sheet,.app-seasonal,.app-cuisines,.app-subcategory-tabs,.app-cuisine-picker){background:#243229;color:#edf2e8;border-color:#4d614f}
+html[data-theme=dark] .app-shell :is(.mp-book-step,.mp-step-paragraph,.mp-recipe-description,.ic-heading,.ic-heading>p,.ic-heading h1,.my-detail p,.my-detail h2,.my-link-list small,.ic-guide-content li p){color:#e0e9d8}
+html[data-theme=dark] .app-shell .ic-entry-actions>button{background:#26382b;color:#e4eddd;border-color:#708467}
+html[data-theme=dark] .app-shell .ic-entry-actions>.ic-camera-action{background:#b8d4a9;color:#162c20;border-color:#d0e5c4}
+html[data-theme=dark] .app-shell .ic-camera-action :is(b,small,span){color:#162c20}
+html[data-theme=dark] .app-shell :is(.app-cuisines,.app-cuisine-picker) button b{color:#edf2e8;opacity:1}
+html[data-theme=dark] .app-shell .app-cuisine-icon{background:#394b37}
+html[data-theme=dark] .app-shell :is(.ic-primary,.mp-primary,.app-theme-settings button[aria-pressed=true],.mobile-nav button.active){background:#b8d4a9!important;color:#162c20!important;border-color:#b8d4a9}
+html[data-theme=dark] .app-shell :is(.ic-primary,.mp-primary,.app-theme-settings button[aria-pressed=true],.mobile-nav button.active) :is(span,b,small){color:#162c20}
+html[data-theme=dark] .app-shell button:disabled{opacity:.65}
+html[data-theme=dark] .app-shell :is(button,a,input,textarea,select):focus-visible{outline:3px solid #dfbf7e;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.ic-produce,.app-shell .ic-camera-core circle:first-of-type{animation:none!important}.ic-produce{translate:none;scale:none;opacity:1}}
+html[data-theme=dark] .app-shell :is(.cb-hot-card,.cb-sidebar,.cb-guide,.cb-search,.cb-pagination button,.cb-sidebar nav button,.ca-article,.ca-comment,.ca-comment-editor,.ca-related,.ca-actions button,.mp-recipe-breadcrumb,.mp-book-running-head,.mp-meal-selector,.mp-prep-summary,.mp-ingredient-table-head,.mp-book-amounts,.my-profile-form,.ic-recognized-tags span,.ic-suggestions button,.ic-secondary,.ic-guide-icon){background:#26382c;color:#e4eddd;border-color:#53684f}
+html[data-theme=dark] .app-shell :is(.cb-title-cell button,.cb-rank,.cb-heading,.cb-toolbar,.cb-hot-heading,.cb-title-cell,.ca-title,.ca-content,.ca-comment-content,.mp-book-note p,.mp-step-paragraph,.mp-book-step h3,.app-home-greeting,.app-home-greeting h2){color:#edf2e8}
+html[data-theme=dark] .app-shell :is(.cb-hot-meta,.cb-mobile-meta,.cb-board-bottom,.cb-pagination,.cb-row-category,.cb-category,.ca-meta,.ca-comment-meta,.mp-book-running-head,.mp-book-note span){color:#c1cfba}
+html[data-theme=dark] .app-shell :is(.cb-sidebar nav button.active,.cb-write,.ca-primary,.ic-suggestions button[aria-pressed=true],.app-subcategory-tabs button[aria-pressed=true],.app-seasonal-filters button[aria-pressed=true]){background:#405b42;color:#f4f7ee;border-color:#8ca582}
+html[data-theme=dark] .app-shell :is(.app-cuisine-grid button,.app-cuisine-picker button){opacity:1}
+
+/* Equal glass buttons in both themes; no opacity applied to content. */
+html[data-theme=dark] .app-shell .ic-entry-actions>button,html[data-theme=dark] .app-shell .ic-entry-actions>.ic-camera-action{background:rgba(48,68,51,.42);color:#e5efdd;border-color:#718468;box-shadow:inset 0 1px 0 #ffffff0b;transform:none}
+html[data-theme=dark] .app-shell .ic-entry-actions>button :is(span,b,svg){color:#e5efdd;opacity:1}
+html[data-theme=dark] .app-shell .ic-entry-actions>button small{color:#c1d2b8;opacity:1}
+html[data-theme=dark] .app-shell .ic-entry-actions>button>span{background:rgba(126,152,110,.18)}
+@media(prefers-reduced-motion:reduce){.ic-produce-vortex{animation:none!important;transform:none;opacity:1}}
+/* A single coherent food photography sprite, original artwork for MyPrep. */
+.app-shell .app-cuisine-icon{overflow:hidden;border:1px solid #e5e7dc;background:#f8f7f2;box-shadow:0 3px 9px #30412d0b}
+.app-shell .app-cuisine-icon .cuisine-photo-icon{display:block;width:100%;height:100%;border-radius:inherit;background-image:url('/food/categories/cuisine-photographic-v1.png');background-repeat:no-repeat;background-size:500% auto;filter:saturate(.9);opacity:1}
+html[data-theme=dark] .app-shell .app-cuisine-icon{border-color:#5d7055;background:#f8f7f2}
+
+/* Weekly recommendations move continuously with an identical second lap. */
+.app-shell .mp-weekly-rail.mp-weekly-auto{scroll-snap-type:none!important;scroll-behavior:auto!important;overflow-anchor:none}
+.app-shell .mp-weekly-auto>.mp-weekly-page{scroll-snap-align:none!important;flex-shrink:0}
+@media(prefers-reduced-motion:reduce){.app-shell .mp-weekly-rail.mp-weekly-auto{scroll-snap-type:x proximity!important}}
+.my-account-actions{display:flex;flex-direction:column;align-items:center;gap:18px;padding:30px 0 12px;border-top:1px solid var(--line);margin-top:28px}
+.app-shell .my-logout-button{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border-radius:17px;border:1px solid #bfd0b5;background:linear-gradient(135deg,#edf1e5,#e1e9d9);color:#31543d;font-size:14px;font-weight:650;box-shadow:inset 0 1px 0 #ffffffc9,0 4px 12px #29452e08;transition:background .2s,transform .2s}
+.app-shell .my-logout-button:hover{background:#dce6d2;transform:translateY(-1px)}
+.app-shell .my-withdraw-link{border:0;background:none;color:#7b8275;font-size:11px;padding:8px 16px;text-decoration:underline;text-underline-offset:4px}
+.my-withdraw-dialog{width:min(430px,calc(100% - 32px));max-height:calc(100dvh - 40px);overflow:auto;border:1px solid #dce2d3;border-radius:24px;padding:26px;background:#fbfaf5;color:#294534;box-shadow:0 20px 80px #172d3433}
+.my-withdraw-dialog::backdrop{background:#17282080;backdrop-filter:blur(5px)}
+.my-withdraw-heading{display:flex;align-items:center;justify-content:space-between}.my-withdraw-heading>span{background:#f1e6d9;color:#936748;padding:13px;border-radius:16px;display:flex}.my-withdraw-heading>button{display:grid;place-items:center;border:0;background:none;padding:9px;color:inherit}
+.my-withdraw-dialog h2{font-size:22px;line-height:1.5;margin:19px 0 10px}.my-withdraw-dialog p,.my-withdraw-dialog li{font-size:12px;line-height:1.85}.my-withdraw-dialog ul{padding-left:20px;margin:16px 0}.my-withdraw-note{padding:12px;background:#edf0e5;border-radius:12px}.my-withdraw-dialog label{display:block;font-size:12px;margin:22px 0 9px}.my-withdraw-dialog input{width:100%;padding:13px;border-radius:11px;border:1px solid #b7c5ab;background:#fffefb;color:#294534;font-size:15px}.my-withdraw-buttons{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:21px}.my-withdraw-buttons button{min-height:46px;border:1px solid #c6d1bb;border-radius:12px;background:#eef1e6;color:#31543d;font-size:12px;font-weight:600}.my-withdraw-buttons button[type=submit]{background:#874e3f;border-color:#874e3f;color:#fff9f1}.my-withdraw-buttons button:disabled{opacity:.5}.my-account-error{color:#a34035!important}
+html[data-theme=dark] .app-shell .my-logout-button{background:linear-gradient(135deg,#344b37,#293e2f);color:#e7efdf;border-color:#708767;box-shadow:inset 0 1px 0 #ffffff12}
+html[data-theme=dark] .app-shell .my-withdraw-link{color:#bbc9b6}
+html[data-theme=dark] .app-shell .my-withdraw-note{background:#304333;color:#e3ecda}
+html[data-theme=dark] .app-shell .my-withdraw-buttons button{background:#344b37;color:#edf2e8;border-color:#6b805f}
+html[data-theme=dark] .app-shell .my-withdraw-buttons button[type=submit]{background:#a26350;color:#fff9f1;border-color:#bc816d}
+/* Serif headings echo the wordmark; reading text keeps a crisp sans face. */
+.app-shell :is(.app-screen-title b,.my-group h2,.app-theme-settings h2,.mp-weekly-heading h2,.cb-toolbar h2,.cb-heading h1,.ic-heading h1,.my-detail h2){font-family:'Noto Serif KR','Batang',Georgia,serif;font-weight:600;letter-spacing:-.6px;line-height:1.5}
+.app-shell .my-group h2,.app-shell .app-theme-settings h2{font-size:23px}
+.app-shell .mp-weekly-heading h2{font-size:25px}
+.app-shell .cb-guide{align-items:flex-start;gap:10px;line-height:1.8}.app-shell .cb-guide>b{flex-shrink:0}
+.account-entry{position:relative;padding:30px 6px 20px;max-width:420px;margin:auto}.account-entry-close{position:absolute;right:0;top:0;border:0;background:none;padding:9px;color:inherit}.account-entry>.mp-brand{margin-bottom:25px}.account-entry h1{font-family:'Noto Serif KR',Georgia,serif;font-size:27px;margin:12px 0}.account-entry>p{line-height:1.9;font-size:13px;color:var(--muted)}.account-entry .eyebrow{font-size:9px;letter-spacing:1.5px}.account-entry label{display:block;font-size:12px;margin:22px 0 8px}.account-entry input{width:100%;padding:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px}.account-entry small{font-size:11px;line-height:1.8;display:block;margin-top:7px}.app-shell .account-continue{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:15px;background:#315740;color:#fffdf6;padding:16px;font-size:13px;font-weight:650;margin:23px 0 12px}.app-shell .account-note{font-size:11px;line-height:1.9}.my-auth-choice{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}.app-shell .my-auth-choice button:last-child{background:#315740;color:#fffdf6}.account-identity{padding:16px;border-radius:15px;background:var(--soft)}
+html[data-theme=dark] .app-shell .account-continue{background:#b8d4a9;color:#162c20}
+/* Avoid expensive glass blur on small mobile buttons. */
+@media(max-width:700px){.app-shell .ic-entry-actions>button{backdrop-filter:none}.app-shell .recipe-card{box-shadow:none}.app-shell .mp-weekly-photo img{image-rendering:auto}}
+/* Manual browsing and automatic movement coexist. */
+.app-shell .mp-weekly-rail.mp-weekly-auto{overflow-x:auto!important;touch-action:pan-x pan-y pinch-zoom;cursor:grab;-webkit-overflow-scrolling:touch;user-select:none;overscroll-behavior-x:contain}
+.app-shell .mp-weekly-auto:active{cursor:grabbing}
+.app-shell .mp-weekly-auto img{-webkit-user-drag:none;user-select:none}
+/* Keep just one divider between the theme controls and recipe section. */
+.app-shell .my-dashboard>.app-theme-settings{border-bottom:0;padding-bottom:0;margin-bottom:0}
+/* Opaque iOS-inspired raised controls, with crisp icons in both themes. */
+.app-shell .ic-entry-actions>button,.app-shell .ic-entry-actions>button:first-child,.app-shell .ic-entry-actions>.ic-camera-action{background:#fffefa;border:1px solid #c5d2bd;box-shadow:0 6px 15px #293f2a13,inset 0 1px 0 #ffffff;border-radius:23px;min-height:132px;backdrop-filter:none;transform:none}
+.app-shell .ic-entry-actions>button>span,.app-shell .ic-entry-actions>.ic-camera-action>span{background:#e4ecdc;color:#284e37;width:49px;height:49px;border-radius:16px;box-shadow:inset 0 1px 2px #ffffffa6}
+.app-shell .ic-entry-actions>button :is(b,svg){color:#284e37;opacity:1}
+.app-shell .ic-entry-actions>button small{color:#56734f;opacity:1}
+.app-shell .ic-entry-actions>.ic-camera-action{background:#ecf1e5;border-color:#adc09f;box-shadow:0 6px 17px #293f2a18,inset 0 1px 0 #ffffff}
+.app-shell .ic-entry-actions>button:hover{background:#f2f6ed;box-shadow:0 7px 18px #293f2a20}
+.app-shell .ic-entry-actions>button:active{transform:scale(.97);box-shadow:0 2px 6px #293f2a18}
+html[data-theme=dark] .app-shell .ic-entry-actions>button,html[data-theme=dark] .app-shell .ic-entry-actions>.ic-camera-action{background:#2d4032;border-color:#718568;box-shadow:0 5px 14px #00000029,inset 0 1px 0 #ffffff12}
+html[data-theme=dark] .app-shell .ic-entry-actions>button>span{background:#425a3d;color:#edf4e6}
+html[data-theme=dark] .app-shell .ic-entry-actions>button :is(b,svg){color:#edf4e6}
+html[data-theme=dark] .app-shell .ic-entry-actions>button small{color:#c9dabb}
+.app-shell .app-cuisine-icon .cuisine-photo-icon{background-image:url('/food/categories/cuisine-clay-v2.png');filter:saturate(1.08) contrast(1.02)}
+
+/* Matched, raised source controls and mobile board alignment. */
+.app-shell .ic-entry-actions>button:nth-child(n){background:#fffefa;border-color:#bccdb3;box-shadow:0 8px 20px #293f2a1c,inset 0 1px 0 #fff;display:flex;align-items:center;justify-content:center;gap:9px;text-align:center}
+.app-shell .ic-entry-actions>button:nth-child(n)>span{background:#dce8d4;color:#284e37;box-shadow:0 4px 9px #284e3724,inset 0 1px 0 #ffffffd9;flex-shrink:0;margin:0}
+.app-shell .ic-entry-actions>button:nth-child(n) svg{color:#284e37;width:27px;height:27px;filter:drop-shadow(0 1px 1px #284e3720)}
+.app-shell .ic-entry-actions>button :is(b,small){display:block;width:100%;margin:0;line-height:1.5;text-align:center}
+.app-shell .cb-tools{min-width:0}.app-shell .cb-search{min-width:0}.app-shell .cb-search input{line-height:1.5;margin:0;padding:0;align-self:center}
+.app-shell .cb-tools select{flex-shrink:0;min-width:84px;line-height:normal;box-sizing:border-box;padding:0 26px 0 12px;background-position:right 10px center;text-align:left}
+.app-shell .cb-board-bottom{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;padding-top:20px}
+.app-shell .cb-pagination{grid-column:2;justify-content:center;margin:0}
+.app-shell .cb-write-button{grid-column:3;justify-self:end;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 18px;border-radius:14px;box-shadow:0 5px 14px #275a3f24;white-space:nowrap}
+.app-shell .cb-table tbody tr:nth-child(even){background:#e9eee536}
+html[data-theme=dark] .app-shell .ic-entry-actions>button:nth-child(n){background:#2d4032!important;border-color:#78916f!important;box-shadow:0 6px 16px #0004,inset 0 1px 0 #ffffff16}
+html[data-theme=dark] .app-shell .ic-entry-actions>button:nth-child(n)>span{background:#425d3c!important;color:#edf4e6!important;box-shadow:0 4px 10px #0003,inset 0 1px 0 #ffffff18}
+html[data-theme=dark] .app-shell .ic-entry-actions>button:nth-child(n) svg{color:#edf4e6}
+html[data-theme=dark] .app-shell .cb-table tbody tr:nth-child(even){background:#ffffff04}
+@media(max-width:700px){.app-shell .cb-tools{display:grid;grid-template-columns:minmax(0,1fr) 88px;align-items:stretch;gap:8px}.app-shell .cb-search,.app-shell .cb-tools select{height:44px;min-height:44px}.app-shell .cb-tools select{width:88px;font-size:12px}.app-shell .cb-title-cell{align-items:center;row-gap:5px}.app-shell .cb-row-category{line-height:1.6}.app-shell .cb-title-cell button{flex:1;min-width:0;line-height:1.6}.app-shell .cb-mobile-meta{align-items:center;line-height:1.5}.app-shell .cb-mobile-meta b{font-weight:500}.app-shell .cb-write-button{font-size:12px;padding:10px 13px}.app-shell .ic-entry-actions>button:nth-child(n){padding:16px 4px;min-height:136px}.app-shell .ic-entry-actions small{font-size:10px;letter-spacing:-.3px}}
+
+/* Keep the screen header as the only community title and top divider. */
+.app-shell .mp-community>.cb-hot{border-top:0;padding-top:0}
+
+/* Broad capture burst with tapered champagne rays and a soft afterglow. */
+.ic-shutter-flash{opacity:1;pointer-events:none;color:#cbb583}
+.ic-shutter-bloom,.ic-shutter-wave,.ic-shutter-rays,.ic-shutter-flare{transform-box:view-box;transform-origin:170px 122px;opacity:0;animation-duration:5.4s;animation-timing-function:linear;animation-iteration-count:infinite}
+.ic-shutter-bloom{animation-name:ic-capture-bloom}
+.ic-shutter-wave{fill:none;animation-name:ic-capture-wave}
+.ic-shutter-wave-two{animation-name:ic-capture-wave-two}
+.ic-shutter-rays{animation-name:ic-capture-rays;filter:drop-shadow(0 0 3px #e8d6a7)}
+.ic-shutter-flare{animation-name:ic-capture-flare}
+@keyframes ic-capture-bloom{0%,60%{opacity:0;transform:scale(.35)}63%{opacity:1;transform:scale(1)}69%{opacity:.6;transform:scale(1.08)}83%,100%{opacity:0;transform:scale(1.15)}}
+@keyframes ic-capture-wave{0%,61%{opacity:0;transform:scale(.6)}64%{opacity:.9;transform:scale(1)}81%,100%{opacity:0;transform:scale(3.55)}}
+@keyframes ic-capture-wave-two{0%,65%{opacity:0;transform:scale(.7)}68%{opacity:.55;transform:scale(1)}88%,100%{opacity:0;transform:scale(3.7)}}
+@keyframes ic-capture-rays{0%,61%{opacity:0;transform:scale(.3)}64%{opacity:1;transform:scale(.9)}69%{opacity:.55;transform:scale(1)}79%,100%{opacity:0;transform:scale(1.05)}}
+@keyframes ic-capture-flare{0%,61%{opacity:0;transform:scaleX(.2)}64%{opacity:.9;transform:scaleX(1)}75%,100%{opacity:0;transform:scaleX(1.06)}}
+html[data-theme=dark] .ic-shutter-flash{color:#e6d5ad}
+@media(prefers-reduced-motion:reduce){.ic-shutter-flash{display:none}.ic-shutter-flash *{animation:none!important}}
+
+/* Fixed-size cuisine icons with horizontal browsing. */
+.app-shell .app-cuisine-picker{display:flex;gap:13px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;padding:7px 5px 14px;scrollbar-width:none}
+.app-shell .app-cuisine-picker>button{flex:0 0 64px;width:64px;min-width:64px;gap:8px;scroll-snap-align:start}
+.app-shell .app-cuisine-picker .app-cuisine-icon{width:64px;height:64px;max-width:none;border-radius:20px}
+.app-shell .app-cuisine-picker b{font-size:12px;line-height:1.5;white-space:nowrap}
+.app-shell .app-cuisine-picker .cuisine-all svg{width:29px;height:29px}
+.app-shell .app-cuisine-picker>button[aria-pressed=true] .app-cuisine-icon{outline-offset:3px}
+.app-shell .app-cuisine-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.app-shell .app-cuisine-grid .app-cuisine-icon{width:100%;height:auto;aspect-ratio:1}
+.app-shell .app-cuisine-icon.cuisine-간식{background:linear-gradient(145deg,#fff7e9,#f0e4d0)}
+.app-shell .cuisine-snack-art{width:100%;height:100%;filter:drop-shadow(0 3px 3px #67482a1c)}
+
+.app-shell .app-cuisine-icon .cuisine-snack-photo{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;filter:saturate(1.08) contrast(1.02)}
+
+.app-shell .app-cuisine-icon .cuisine-illustrated-icon{display:block;width:100%;height:100%;border-radius:inherit;background-image:url('/food/categories/cuisine-illustrated-v1.png');background-repeat:no-repeat;background-size:682.666667% 229.333333%;filter:none}
+
+/* Slightly larger food illustrations on mobile, retaining horizontal browsing. */
+@media(max-width:760px){
+.app-shell .app-cuisine-grid{display:flex;gap:13px;overflow-x:auto;overflow-y:hidden;padding:5px 4px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
+.app-shell .app-cuisine-grid::-webkit-scrollbar{display:none}
+.app-shell .app-cuisine-grid>button,.app-shell .app-cuisine-picker>button{flex:0 0 76px;min-width:76px;width:76px;gap:9px}
+.app-shell .app-cuisine-grid .app-cuisine-icon,.app-shell .app-cuisine-picker .app-cuisine-icon{width:76px;height:76px;max-width:none;border-radius:22px}
+.app-shell .app-cuisine-grid b,.app-shell .app-cuisine-picker b{font-size:13px;line-height:1.5;white-space:nowrap}
+.app-shell .app-cuisine-picker{gap:13px}
+}
+
+/* Home: six generous food tiles in one row, using the available screen width. */
+@media(max-width:760px){
+.app-shell .app-home .app-cuisines,.app-shell .mp-home .app-cuisines{margin-left:-14px;margin-right:-14px;padding:12px 5px;border-radius:20px}
+.app-shell .app-cuisine-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;overflow:visible;padding:0}
+.app-shell .app-cuisine-grid>button{width:100%;min-width:0;gap:7px}
+.app-shell .app-cuisine-grid .app-cuisine-icon{width:100%;height:auto;max-width:80px;aspect-ratio:1;border-radius:17px;overflow:hidden}
+.app-shell .app-cuisine-grid .cuisine-illustrated-icon{transform:scale(1.1);transform-origin:center}
+.app-shell .app-cuisine-grid b{font-size:12px;line-height:1.5;letter-spacing:-.6px;white-space:nowrap}
+}
+@media(max-width:350px){.app-shell .app-cuisine-grid{gap:2px}.app-shell .app-cuisine-grid b{font-size:11px}.app-shell .app-cuisine-grid .app-cuisine-icon{border-radius:14px}}
+
+/* Compact mobile header, retaining comfortable touch targets. */
+@media(max-width:760px){
+.app-shell .site-header{height:64px;min-height:64px}
+.app-shell .site-header .header-inner{padding:8px 17px;gap:10px}
+.app-shell .site-header .mp-brand{gap:8px}
+.app-shell .site-header .mp-brand-symbol{width:29px;height:35px}
+.app-shell .site-header .mp-brand-type>span{font-size:29px;line-height:1.05}
+.app-shell .site-header .mp-brand-type small{font-size:6px;margin-top:4px;letter-spacing:.8px}
+.app-shell .app-search-pill{height:40px;min-height:40px;padding:0 12px}
+.app-shell .app-screen-title button{height:44px;min-width:40px}
+.app-shell .app-screen-title b{font-size:20px}
+}
+/* Put seasonal ingredients beside the recipe title. */
+.app-shell .mp-weekly-caption.has-ingredient-note{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center}
+.app-shell .mp-weekly-caption.has-ingredient-note>span{grid-column:1/-1}
+.app-shell .mp-weekly-caption.has-ingredient-note h3{grid-column:1;min-width:0}
+.app-shell .mp-weekly-caption.has-ingredient-note .app-seasonal-match{grid-column:2;grid-row:2;max-width:110px;text-align:right;font-size:11px;line-height:1.6;margin:5px 0 0;word-break:keep-all;color:#65775d}
+/* Dark profile: continuous background with softly raised, rounded controls. */
+html[data-theme=dark] .app-shell :is(.my-dashboard,.my-detail,.my-group){background:transparent!important;box-shadow:none}
+html[data-theme=dark] .app-shell .my-group{border-top-color:#ffffff12}
+html[data-theme=dark] .app-shell .my-profile{background:#203029!important;border:0!important;border-radius:22px;box-shadow:none}
+html[data-theme=dark] .app-shell .my-dashboard>.app-theme-settings{background:transparent!important;border:0!important;border-radius:0;padding:12px 0;margin:8px 0 16px;box-shadow:none}
+html[data-theme=dark] .app-shell .my-link-list{background:#203029!important;border:1px solid #ffffff0d!important;border-radius:20px;overflow:hidden;box-shadow:none}
+html[data-theme=dark] .app-shell .my-link-list>button{background:transparent!important;border-color:#ffffff12!important}
+html[data-theme=dark] .app-shell :is(.my-profile>i,.my-link-list i){background:#30443a!important;color:#d2e3c9!important}
+html[data-theme=dark] .app-shell .has-ingredient-note .app-seasonal-match{color:#bac8bc!important}
+
+/* Shared dialogs: keep close control out of scrolling form fields. */
+.app-shell dialog.app-content-dialog{padding-top:28px;scroll-padding:24px 0 100px;max-height:calc(100dvh - 24px);overflow-x:hidden}
+.app-shell dialog.app-content-dialog>.close{position:absolute;float:none;top:14px;right:14px;margin:0;width:40px;height:40px;min-height:40px;background:#e8eee1;color:#294534;box-shadow:none}
+.app-shell dialog.app-content-dialog>.close svg{color:inherit!important;opacity:1;stroke-width:2}
+.app-shell .app-content-dialog>h2{padding-right:36px;margin-right:0}
+.app-shell .app-content-dialog>.eyebrow{display:block;padding-right:44px}
+.app-shell .form{min-width:0;padding-bottom:8px}
+.app-shell .form>label{min-width:0}
+.app-shell .form :is(input,textarea,select){max-width:100%;box-sizing:border-box;line-height:1.6}
+.app-shell .form select{padding-right:32px}
+.app-shell .form .photo-upload{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:16px;min-height:0;height:auto}
+.app-shell .form .photo-upload input[type=file]{width:100%;min-width:0;max-width:100%;height:auto;min-height:44px;padding:6px;font-size:12px;line-height:1.6;border-radius:9px}
+.app-shell input[type=file]::file-selector-button{font:inherit;padding:8px 10px;margin-right:8px;border:0;border-radius:7px;background:#e5ecde;color:#294534;cursor:pointer}
+.app-shell .upload-preview{max-width:100%;height:auto;object-fit:contain}
+/* Native controls and all formerly pale helper surfaces share a night palette. */
+html[data-theme=dark]{color-scheme:dark;--bg:#141b19;--paper:#222e28;--ink:#f1f4ed;--soft:#2b3b32;--muted:#bac8bc;--line:#495b4e;--green:#bdd9a6}
+html[data-theme=light]{color-scheme:light}
+html[data-theme=dark] .app-shell :is(dialog.app-content-dialog>.close,.ic-guide-close,.account-entry-close){background:#34453b!important;color:#eef4e8!important;border-color:#526758!important}
+html[data-theme=dark] .app-shell :is(.photo-upload,.post-edit-photo,.comment,.ca-reactions button,.ca-other-posts>button,.ca-title-tools button,.ca-comment-heading button,.ca-inline-edit,.ms-results>button,.ms-keywords li button,.ms-section-title>button,.ic-example,.ic-example-ingredients,.ic-confirm-mascot,.ic-photo-label,.ic-guide-number,.ic-search,.ic-photo-preview>button,.ic-text-back,.mp-rail-controls button,.mp-serving-stepper button,.mp-page-dots button,.mp-book-cover,.mp-page-corner,.mp-book:after,.detail-tags>span,.calc-info,.notice,.account-identity){background:#26372e!important;color:#e5eddf!important;border-color:#526658!important;box-shadow:none}
+html[data-theme=dark] .app-shell .form .photo-upload{border:1px dashed #657d66!important;border-radius:13px}
+html[data-theme=dark] .app-shell .photo-upload input[type=file]{background:#1b2720!important;color:#e5eddf!important;border:1px solid #526658!important}
+html[data-theme=dark] .app-shell input[type=file]::file-selector-button{background:#3d5343;color:#f1f5ec}
+html[data-theme=dark] .app-shell :is(input,textarea)::placeholder{color:#aebfb2!important;opacity:1}
+html[data-theme=dark] .app-shell :is(select,option,optgroup){color-scheme:dark;background-color:#1b2720!important;color:#f1f4ed!important}
+html[data-theme=dark] .app-shell :is(.form label,.photo-upload,.ca-comment-editor label,.ic-guide-content p,.ic-example span,.ic-example b,.calc-info h3,.notice p){color:#d3dfce!important}
+html[data-theme=dark] .app-shell :is(.ca-reactions button,.ca-title-tools button,.ca-comment-heading button,.mp-rail-controls button,.mp-serving-stepper button,.mp-page-dots button) svg{color:#dbe8d4!important}
+html[data-theme=dark] .app-shell .ic-error{background:#422b29!important;color:#f4cfbf!important;border-color:#946556!important}
+html[data-theme=dark] .app-shell .error-banner{background:#422b29!important;color:#f4cfbf!important}
+html[data-theme=dark] .app-shell :is(.ca-other-posts>button:hover,.ms-results>button:hover,.ms-keywords li button:hover){background:#354b3c!important}
+html[data-theme=dark] .app-shell :is(.ic-result-selection>button,.mp-page-dots button.active){background:#b8d4a4!important;color:#15251a!important}
+@media(max-width:480px){.app-shell dialog.app-content-dialog{width:100%;max-width:100%;padding-left:18px;padding-right:18px;padding-bottom:calc(28px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0}.app-shell .app-content-dialog h2{font-size:22px}.app-shell .form>button[type=submit],.app-shell .form>.btn{min-height:50px;white-space:normal}}
+
+/* Compact header on every viewport, including desktop's app-width preview. */
+.app-shell .site-header{height:62px;min-height:62px}
+.app-shell .site-header .header-inner{padding-top:7px;padding-bottom:7px}
+.app-shell .site-header .mp-brand-symbol{width:28px;height:34px}
+.app-shell .site-header .mp-brand-type>span{font-size:29px;line-height:1.05}
+.app-shell .site-header .mp-brand-type small{font-size:6px;margin-top:4px;letter-spacing:.8px}
+@media(max-width:760px){.app-shell .site-header{height:58px;min-height:58px}.app-shell .site-header .header-inner{padding-top:5px;padding-bottom:5px}.app-shell .site-header .mp-brand-symbol{width:27px;height:32px}.app-shell .site-header .mp-brand-type>span{font-size:28px}}
+/* Home sections sit directly on the page in night mode, without card panels. */
+html[data-theme=dark] .app-shell .mp-home,
+html[data-theme=dark] .app-shell .mp-home :is(.app-seasonal,.app-cuisines,.mp-weekly,.mp-weekly-heading,.mp-weekly-rail,.mp-weekly-page,.mp-weekly-recipe,.mp-weekly-caption,.app-seasonal-filters){background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;outline:0}
+html[data-theme=dark] .app-shell .mp-home .app-seasonal{border-top:0!important}
+
+/* Keep structural separators visible without painting section-sized panels. */
+html[data-theme=dark] .app-shell .site-header{border-bottom:1px solid #65756b!important}
+html[data-theme=dark] .app-shell .mp-home .app-seasonal{border-top:1px solid #53655a!important}
+html[data-theme=dark] .app-shell :is(.mp-community,.cb-layout,.cb-sidebar,.cb-sidebar nav,.cb-board,.cb-toolbar,.cb-board-bottom,.ca-page,.ca-main,.ca-sidebar){background:transparent!important;background-image:none!important;box-shadow:none!important}
+html[data-theme=dark] .app-shell .mp-community .cb-sidebar{border:0!important;border-radius:0}
+html[data-theme=dark] .app-shell .mp-community .cb-sidebar-title{background:transparent!important}
+html[data-theme=dark] .app-shell .mp-community :is(.cb-table,.cb-table tbody,.cb-table tbody tr,.cb-table tbody td,.cb-row-main,.cb-title-cell,.cb-empty){background:transparent!important;box-shadow:none!important}
+html[data-theme=dark] .app-shell .mp-community .cb-toolbar{border-bottom-color:#718573!important}
+html[data-theme=dark] .app-shell .mp-community .cb-hot{background:transparent!important;border-bottom-color:#53655a!important}
+
+/* Explicit divider between cuisine icons and weekly recommendations. */
+.app-shell .mp-home>.app-home-menu-divider{display:block;width:100%;height:1px;min-height:1px;margin:0;border:0!important;background:#ccd4c5!important;opacity:1;box-shadow:none}
+html[data-theme=dark] .app-shell .mp-home>.app-home-menu-divider{background:#758479!important}
+
+/* The explicit divider is the sole line above weekly recommendations. */
+.app-shell .mp-home>.app-home-menu-divider+.mp-weekly{border-top:0!important;margin-top:0;padding-top:18px}
+
+/* Search: explicit night foregrounds, including mobile WebKit text fill. */
+html[data-theme=dark] .app-shell .app-header-tools .app-search-pill{background:#2b3c32!important;border:1px solid #607565!important;color:#f0f5eb!important;opacity:1}
+html[data-theme=dark] .app-shell .app-header-tools .app-search-pill :is(span,svg){color:#edf4e6!important;-webkit-text-fill-color:#edf4e6;opacity:1}
+html[data-theme=dark] .app-shell .ms-page{color:#f1f4ed}
+html[data-theme=dark] .app-shell .ms-search-bar form{background:#2b3c32!important;border:1px solid #607565!important}
+html[data-theme=dark] .app-shell :is(.ms-search-bar input,.cb-search input,.mp-catalog-search-block input){color:#f5f8f1!important;-webkit-text-fill-color:#f5f8f1!important;caret-color:#d2e9bc!important;opacity:1}
+html[data-theme=dark] .app-shell :is(.ms-search-bar input,.cb-search input,.mp-catalog-search-block input)::placeholder{color:#ccd9c9!important;-webkit-text-fill-color:#ccd9c9!important;opacity:1}
+html[data-theme=dark] .app-shell .ms-search-bar form button{color:#e2eed9!important}
+html[data-theme=dark] .app-shell :is(.ms-keywords button,.ms-keywords button span,.ms-chip button,.ms-results h3,.ms-results-title h2){color:#edf4e6!important;-webkit-text-fill-color:#edf4e6;opacity:1}
+html[data-theme=dark] .app-shell :is(.ms-no-history,.ms-empty p,.ms-results p,.ms-results-title>span,.ms-section-title>button){color:#bdcdbd!important;-webkit-text-fill-color:#bdcdbd}
+html[data-theme=dark] .app-shell .ms-search-bar input:-webkit-autofill{-webkit-text-fill-color:#f5f8f1!important;box-shadow:0 0 0 100px #2b3c32 inset!important}
+
+/* Article and comments flow directly on the night page, without green panels. */
+html[data-theme=dark] .app-shell .ca-page :is(.ca-article,.ca-article-head,.ca-body,.ca-reactions,.ca-comments,.ca-comment,.ca-comment-content,.ca-comment-heading,.ca-comment-editor,.ca-other-posts,.ca-other-posts>button,.ca-title-tools button,.ca-comment-heading button,.ca-reactions button){background:transparent!important;background-image:none!important;box-shadow:none!important}
+html[data-theme=dark] .app-shell .ca-page .ca-article{border:0!important;border-radius:0}
+html[data-theme=dark] .app-shell .ca-page :is(.ca-article-head,.ca-reactions,.ca-comment,.ca-other-posts>button){border-color:#53655a!important}
+html[data-theme=dark] .app-shell .ca-page .ca-comment-editor{border:1px solid #53655a!important;border-radius:14px}
+
+/* Keep account content and cooking text on their parent surfaces in dark mode. */
+html[data-theme=dark] .app-shell :is(.my-dashboard,.my-detail) :is(.my-profile,.my-profile-form,.my-menu-grid,.my-menu-grid > button,.my-post-list,.my-post-list > button,.my-prep-list,.my-link-list,.my-link-list > button) {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-theme=dark] :is(.mp-book,.mp-reader-dialog) :is(.mp-book-running-head,.mp-book-step,.mp-step-toolbar,.mp-step-paragraph,.mp-book-note,.mp-book-swipe-hint,.mp-book-amounts,.mp-page-controls,.mp-page-dots,.mp-page-dots button:not(.active)) {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-theme=dark] :is(.mp-book,.mp-reader-dialog) :is(.mp-book-running-head,.mp-book-note,.mp-book-amounts,.mp-page-controls) {
+  border-color: #53655a !important;
+}
+
+html[data-theme=dark] .my-detail .my-menu-grid > button,
+html[data-theme=dark] .my-detail .my-post-list > button {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #edf2e8;
+}

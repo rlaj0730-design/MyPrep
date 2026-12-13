@@ -1,0 +1,22 @@
+.app-shell .myprep-auth-entry{max-width:440px;margin:0 auto;padding:35px 12px 36px;position:relative;color:#2d4b39}
+.app-shell .myprep-auth-entry>.brand{margin-bottom:24px}
+.app-shell .myprep-auth-entry h1{font-size:26px;line-height:1.5;margin:12px 0}
+.app-shell .myprep-auth-entry>p:not(.eyebrow){font-size:13px;line-height:1.8;color:#6c7e60}
+.app-shell .myprep-auth-form{display:flex;flex-direction:column;gap:8px;margin-top:26px}
+.app-shell .myprep-auth-form>label{font-size:12px;font-weight:600;margin-top:9px}
+.app-shell .myprep-auth-form input{box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:12px 14px;border:1px solid #dce2cf;border-radius:10px;background:#fffef9;color:#2d4b39;font:inherit;font-size:14px}
+.app-shell .myprep-auth-form input:focus-visible{outline:2px solid #718865;outline-offset:2px}
+.app-shell .myprep-password{display:flex;position:relative}.app-shell .myprep-password input{padding-right:48px}
+.app-shell .myprep-password>button{position:absolute;right:3px;top:3px;bottom:3px;width:42px;border:0;background:transparent;color:#748369;display:grid;place-items:center}
+.app-shell .myprep-auth-entry .account-continue{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;min-height:50px;margin-top:16px;border:0;border-radius:13px;background:#345b42;color:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.app-shell .myprep-auth-entry button:disabled{opacity:.5;cursor:default}
+.app-shell .myprep-auth-divider{display:flex;align-items:center;gap:12px;margin:28px 0 18px;color:#859078;font-size:11px;white-space:nowrap}
+.app-shell .myprep-auth-divider:before,.app-shell .myprep-auth-divider:after{content:'';height:1px;background:#dce2d2;flex:1}
+.app-shell .myprep-social-buttons{display:grid;gap:10px}
+.app-shell .myprep-social{width:100%;min-height:48px;padding:11px 15px;border:1px solid #dce2d2;border-radius:11px;display:flex;justify-content:center;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#324936;background:#fff}
+.app-shell .myprep-social.kakao{background:#fee500;border-color:#fee500;color:#251e13}.app-shell .myprep-provider-icon{font-size:18px;font-weight:750}
+.app-shell .myprep-auth-switch{text-align:center;margin-top:23px;font-size:12px}.app-shell .myprep-auth-switch button{border:0;background:transparent;text-decoration:underline;color:#345b42;padding:8px;font:inherit;font-weight:650}
+.app-shell .myprep-auth-form .myprep-auth-error{font-size:12px;line-height:1.7;color:#a04a38;margin:6px 0}
+.app-shell .myprep-social-connections{padding:22px 0;border-top:1px solid #dce2d2;margin-top:22px}.app-shell .myprep-social-connections h3{font-size:16px}.app-shell .myprep-social-connections p{font-size:12px;line-height:1.7;color:#718164}.app-shell .myprep-social-connections>div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html[data-theme=dark] .app-shell .myprep-auth-entry{color:#e8ecdf}html[data-theme=dark] .app-shell .myprep-auth-form input,html[data-theme=dark] .app-shell .myprep-social.google{background:#24372c;color:#e8ecdf;border-color:#526349}
+html[data-theme=dark] .app-shell .myprep-auth-switch button{color:#d5e1c8}

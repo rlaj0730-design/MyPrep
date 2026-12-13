@@ -1,0 +1,19 @@
+/* 원본 사이트 v113의 화면별 스타일을 사용한다. 이전 치수 추정·일괄 확대 규칙은 제거했다. */
+/* DB 찜과 DB 상세 화면의 추가 UI에만 적용한다. 원본 홈의 크기·여백·글꼴은 덮어쓰지 않는다. */
+html .app-shell .db-favorite-control { display: flex; flex-direction: column; align-items: flex-end; position: relative; margin: 0; text-align: right; }
+html .app-shell :is(.db-favorite-button,.db-favorite-login,.db-favorite-retry) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-width: 44px; min-height: 44px; padding: 8px; border: 0; background: transparent;
+  color: inherit; font-size: 13px; line-height: 1.4; text-decoration: none; border-radius: 12px;
+}
+html .app-shell .db-favorite-button[aria-pressed=true] { color: #e03246; }
+html .app-shell :is(.db-favorite-button,.db-favorite-login) svg.lucide,
+html .app-shell .mp-recipe-meta > button svg.lucide { width: 24px; height: 24px; }
+html .app-shell .db-favorite-message { width: max-content; max-width: 220px; margin: 6px 0 0; font-size: 13px; line-height: 1.5; }
+html .app-shell .ic-db-result-favorite { top: 10px; bottom: auto; right: 8px; width: 44px; }
+html .app-shell .ic-db-result-favorite .db-favorite-label { display: none; }
+html .app-shell .ic-db-result-favorite .db-favorite-message { position: absolute; right: 0; top: 44px; margin: 0; padding: 8px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; z-index: 2; }
+
+html .app-shell .db-notebook-favorite { margin-inline-start: auto; }
+html .app-shell .db-notebook-favorite .db-favorite-label { display: inline; }
+html .app-shell .mp-serving-help { display: none; }

@@ -1,0 +1,255 @@
+[
+  {
+    "recipe_id": 30,
+    "recipe_name": "유자 삼치구이",
+    "image_url": "/images/recipes/30.png",
+    "sha256": "ae4121d0d957c0d33db406109ff9349a928599a545a0964d9710b8a1800bb968",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id30. 유자 삼치구이. Korean grilled Japanese Spanish mackerel/samchi skin-on white-fleshed fillet, lightly starch-dusted then pan-fried GOLDEN, topped with glossy PALE GOLDEN yuzu marmalade ginger lemon reduction, a few fine natural yellow YUZU PEEL slivers within sauce. Light citrus glaze NOT dark soyteriyaki. One butterflied oblong fillet or two connected portions, cooked flaky white flesh and silverygray skin edges. Exactrecipe samchi150g,salt,starch20g,oil10g; sauceginger10g,yuzumarmalade50g,lemon20g simmered inwater. No garnish scallion,no sesame,no parsley,no whole lemon wedges,no rice,no salmon,no red tuna,no carrots,no sides. One rectangular clear glass mealprepcontainer. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "삼치(150g), 소금(0.3g), 녹말(20g), 식용유(10g),\n- 소스 : 생강(10g), 유자청(50g), 레몬(20g)",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 삼치는 반으로 잘라지지 않게 편으로\n떠서 소금을 살짝 뿌려 잠시 말려\n놓는다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 손질을 한 삼치에 녹말가루를 입혀\n팬에 기름을 두르고 구워 접시에 담아\n놓는다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 생강은 잘게 썰어, 물에 섞은 후\n거름종이에 걸러 생강즙을 만든다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 유자청에 만들어 놓은 생강즙을 넣고\n섞는다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 냄비에 레몬을 넣고, 물을 넣고 은근히\n끓인다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 레몬을 끓인 물에 ④번을 넣고 졸여\n소스를 만든 후 접시에 담아 놓은 삼치\n위에 소스로 올려 완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  },
+  {
+    "recipe_id": 86,
+    "recipe_name": "단호박 제육볶음",
+    "image_url": "/images/recipes/86.png",
+    "sha256": "411f276e47c17f1bcb565859c1ae3e8306dee55135a4334e00b4a3bb55b6bd1e",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id86. 단호박 제육볶음. Korean spicy stirfried THIN pork slices with substantial THICK sweetpumpkin slices, narrow bamboo shoot strips, softened onion, diagonal scallion and brown shiitake pieces. Red gochujang/gochugaru glaze coats pork and pumpkin, little free liquid, sesame crumbs tiny final garnish. Visible meat thin sliced pork not meatballs/beefcubes, pumpkin distinct orange sweetpumpkin with optional thin darkgreen rind according to unspecificpeeledrecipe, not carrot. Exactingredients pork100g,pumpkin50g,bambooshoots15g,onion10g,scallion10g,shiitake10g,soy5g,gochujang10g,chilipowder5g; blanch pork in doenjangbroth then marinate andstirfry with vegetables,garlic,sesameoil. No white rice,no lettuce,no peas,no broccoli,no cheese,no potato. One clear rectangular glass mealprepcontainer. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "재료 돼지고기(불고기용, 100g), 단호박(50g), 죽순(15g)\n양파(10g), 대파(10g), 마른 표고버섯(10g)\n양념장 저염간장(5g), 고추장(10g), 고춧가루(5g)\n된장육수 된장(5g), 물(150g)\n양념 다진 마늘(3g), 부순 참깨(1g), 참기름(1g)",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 돼지고기는 핏물을 제거하고\n된장육수에 살짝 데친다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 데친 돼지고기에 양념장을 넣고\n재운다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 단호박은 도톰하게 썰고, 죽순,\n양파는 채 썰고, 대파는 어슷 썰고,\n마른 표고버섯은 불린 뒤 먹기\n좋은 크기로 썬다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 팬에 올리브유를 두르고 재운\n돼지고기와 된장육수(50g)를 넣고\n볶는다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 반 정도 익었을 때 단호박과 죽순,\n양파, 대파, 표고버섯, 다진 마늘을\n넣고 볶는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 부순 참깨와 참기름을 넣어\n마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  },
+  {
+    "recipe_id": 132,
+    "recipe_name": "단호박 배추 된장국",
+    "image_url": "/images/recipes/132.png",
+    "sha256": "898e5da0e4ea2f350d79a32e6ccd3bee6d7dd1655a455e9b9947f787e087c77f",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id132. 단호박 배추 된장국. Korean napa cabbage soup in GOLDEN YELLOW very light soybean broth colored by MASHED PEELED sweetpumpkin DISSOLVED into stock. Soft cooked napa cabbage leaves with pale white ribs dominate, slices of king oyster mushroom and a few thin diagonal red chili rings. NO intact pumpkin cubes or rind: pumpkin is mashed and stirred into broth. Scallion and onion used to make stock and strained out, not separate large visible pieces. Exactingredients sweetpumpkin20g,napacabbage50g,kingoystermushroom10g,redchili1g,stockscallion50g+onion50g+water300g,doenjang1g. No tofu,no pork,no shrimp,no carrot,no potato,no parsley. Brothy soup not solid casserole, glass deep rectangular mealprepcontainer. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "•필수재료 : 단호박(20g), 배추(50g), 새송이버섯(10g), 홍고추(1g)\n•육수 : 대파(50g), 양파(50g), 물(300g)\n•양념 : 된장(1g)",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 냄비에 육수 재료를 넣고 10분간\n끓여 체로 건진다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 단호박은 전자레인지에 2분간 넣고\n익힌 후 껍질을 벗겨 으깬다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 배추와 새송이버섯을 먹기 좋은\n크기로 썰고 홍고추는 어슷 썬다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 육수에 단호박을 넣어 잘 풀어준다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 육수에 된장을 풀어 끓인다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 배추와 새송이버섯을 넣어 익힌 후\n홍고추를 넣고 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  },
+  {
+    "recipe_id": 176,
+    "recipe_name": "잣소스 새송이볶음",
+    "image_url": "/images/recipes/176.png",
+    "sha256": "604bc830ca9549f5728f4591cb80994b81f783b659c61c5247caf724fd795ec0",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id176. 잣소스 새송이볶음. Korean pine nut sauce king oyster mushroom dish: THREE SMALL round lightly panfried glutinous-rice crepes (찹쌀전병), arranged individually in clear rectangular glass mealprepcontainer. On each crepe sits a modest spoonful of VERY THIN julienned cooked KING OYSTER MUSHROOM and thin red/yellow bellpepper strips coated in creamy IVORY pine-nut milk honey sauce. No intact thick mushroom steaks, NO whole mushroom caps. Sauce pine nuts BLENDED smooth, NOT whole pine nuts as garnish. Exactrecipe mushroom30g,redpepper10g,yellowpepper10g,glutinousriceflour20g,water30g,salt,oil4g; saucepinenuts5g,honey0.5g,milk5g,salt. No wheat wraps,no meat,no rice mound,no cheese,no greenvegetables,no sesame,no parsley,no extra sides. Food is three crepes topped with sauteed julienned vegetables, not generic mushroom stirfry. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "새송이 버섯 30g, 빨간 파프리카 10g, 노란 파프리카 10g, 찹쌀가루 20g, 물 30g, 소금 0.25g, 올리브유 4g, 잣 5g, 꿀 0.5g, 우유 5g, 소금 0.25g",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 새송이버섯과 파프리카는 가늘게 채썬다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 채선 야채는 팬에 기름을 두르고 살짝 볶아낸다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 찹쌀가루, 물, 소금을 섞어 찹쌀 반죽을 만든다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 팬에 기름을 두르고 반죽을 한 스푼씩 떠 넣어 동그랗게 부친다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 소스 재료를 모두 넣어 믹서에 간다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 채소볶음을 잣소스에 무쳐 찹쌀전병 위에 한 스푼씩 올려낸다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  },
+  {
+    "recipe_id": 224,
+    "recipe_name": "단호박리조또",
+    "image_url": "/images/recipes/224.png",
+    "sha256": "0c27055cfb49021d629a8bebc615ea3fc34796f0ea72504adae98944fc5bd20f",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id224. 단호박리조또. Korean-style SWEETPUMPKIN and BROWN RICE risotto, warm creamy golden-orange color, visible soft brownrice grains and finely minced button mushrooms/onion, pumpkin cooked peeled with rice and broken into sauce. One low generous mound glossy creamy soft risotto, topped modestly with CASHEWS and ALMONDS and a few microgreen young leaves. Exactingredients brownrice100g,peeledsweetpumpkin100g,mushroom20g,onion20g,butter20g,milk30g,sugar10g,pumpkinpowder20g,cream20g,yogurt10g; cashew20g almond20g youngleaves10g. No green pumpkin rind,no pumpkin serving shell,no whole huge pumpkinchunks,no Parmesan or cheese shavings,no shrimp,no scallops,no bacon,no tomato. Not pure soup, rice grains distinguish it. Single rectangular clear glass mealprepcontainer. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "현미(100g), 단호박(100g), 양송이버섯(20g), 양파(20g)\n버터(20g), 우유(30g), 설탕(10g), 단호박가루(20g)\n생크림(20g), 요거트(10g)\n- 곁들임 : 캐슈넛(20g), 아몬드(20g), 어린잎(10g)",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 현미쌀은 깨끗이 씻어 약 30분 이상\n충분히 불린다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 단호박은 껍질을 벗겨 먹기 좋게 썰어\n불린 현미 쌀과 함께 밥을 짓는다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 양송이와 양파는 다져, 냄비에 볶다가\n우유와 설탕, 호박가루를 넣는다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 끓고 있는 냄비에 단호박 현미밥(②)을\n넣고 끓인다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 밥이 어느 정도 어우러지면, 생크림과\n요거트를 섞어 한 번 더 젓는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 만들어진 리조또(⑤) 위에 캐슈넛과\n아몬드, 어린잎 채소를 올려 함께\n완성한다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  },
+  {
+    "recipe_id": 257,
+    "recipe_name": "소고기 무국",
+    "image_url": "/images/recipes/257.png",
+    "sha256": "338c462e82204c3c103450b0ea740041f1241d9c72729310e592e91a7534461d",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone MyPrep recipe photograph, recipe_id257. 소고기 무국. Korean beef and radish soup, abundant light beef broth with SLIGHT reddish tint from a tiny amount gochugaru, not spicy red stew. Visible thin flat irregular white Korean radish slices with translucent cooked edges, small thin browned fully cooked beef slices, soft torn oyster mushrooms, mung bean sprouts, diagonally sliced scallion. Exactsource beef14g,radish15g,scallion3g,oystermushroom5g,mungbeansprout5g,lowsodiumsoy10g,water150g. Recipe also sesameoil to sauté beef and radish, chili powder at end. No tofu,no carrot,no potato,no egg,no rice,no kimchi,no noodles. Single deep glass rectangular mealprepcontainer, modest beef and radish density, soup broth dominant. Match existing photo series: landscape4:3, clear glass roundedrectangular meal-prep container on warm ivory stone, muted olive linen subtly outside container, soft upperleft natural windowlight, elevated45degree close view, central crop-safe subject, realistic homecooked textures, premium restrained editorial colors. No UI,collage,text,labels,watermarks,logos,hands,unlistedingredients.",
+    "ingredients_source": "소고기 14g, 무 15g, 파 3g, 느타리버섯 5g, 숙주 5g, 저염간장 10g, 물 150g",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 소고기를 먹기 좋은 크기로 썬다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 무를 한입 크기로 썬다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 냄비에 참기름을 두르고 고기의 핏기가 없어질 때 까지 볶는다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 고기가 익으면 무를 넣고 투명해질 때 까지 볶는다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 중불에서 물을 붓고 끓으면 느타리버섯을 넣는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 숙주나물과 파를 넣고 한소끔 끓이고 저염간장과 고춧가루를 넣는다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님",
+    "edit_prompt": "Correct this food photograph for 소고기 무국: recipe uses MUNG BEAN SPROUTS (숙주), not thick soybean sprouts (콩나물). Remove all conspicuous round yellow soybean seed heads and replace those tiny yellow spots with very slender off-white mungbean sprout stems, so only fine pale sprouts remain among soup ingredients. Keep all beef, radish slices, scallion, oyster mushrooms, light broth, glass container, linen, lighting and composition unchanged. No new garnish or ingredients, no text or watermark."
+  },
+  {
+    "recipe_id": 364,
+    "recipe_name": "매실장아찌와 과매기구이",
+    "image_url": "/images/recipes/364.png",
+    "sha256": "6a0ebafb9757b4241e01a82b263ca44f34373800999ad16347e98a5c9900fd97",
+    "ai_generated": true,
+    "prompt": "Use case: photorealistic-natural. ONE standalone premium editorial food photograph for MyPrep recipe_id 364. 매실장아찌와 과매기구이. Korean lightly grilled GWAMEGI, semi-dried Pacific saury or herring strips: long narrow flattened fish sections with dark silvery skin edge and firm amber-brown semidried flesh, lightly pan-seared with glossy reddish-brown GOCHUJANG glaze. Arrange 4-5 slender fish strips in same clear glass mealprepcontainer. TOP with a modest cluster of thin julienned Korean pickled GREEN PLUM (maesil-jangajji), oliveyellow-green curved crunchy slivers, NOT cucumber/not scallion/not whole plums; tiny sesame scatter. Exactrecipe gwamegi60g,pickledplum15g,onion,ginger,garlic,gochujang,choppedscallion,soy,plumsyrup,chilipowder,tiny sesame,pepper. Remove tails before grilling, no fish heads, no large mackerel steaks, no salmon, no rice, no lettuce wraps, no lemon wedges, no unrelated garnish. Glaze ginger/garlic/gochujang, plum strips clearly distinct on top. Shared photo series: landscape4:3, a single rounded rectangular clear glass meal-prep container on warm ivory stone, muted olive linen partly outside container, soft upperleft natural window light, elevated45degree close view, food centered and crop safe, realistic finished homecooked texture, restrained colors. No UI,no collage,no text,no logo,no watermark,no hands,no unlisted side dishes.",
+    "ingredients_source": "과메기 60g, 매실장아찌 15g, 양파 5g, 다진 생강 1g, 마늘 1g 고추장 10g, 양파 5g, 다진 마늘 3g, 다진 파 3g, 간장 2g, 매실액 2g, 고춧가루 1g, 물 15g, 통깨 0.1g, 후춧가루 0.1g",
+    "steps_source": [
+      {
+        "step_no": 1,
+        "instruction": "1. 과메기는 꼬리를 잘라낸다."
+      },
+      {
+        "step_no": 2,
+        "instruction": "2. 다진 생강과 마늘즙을 내어 손질한 과메기 위에 뿌린다."
+      },
+      {
+        "step_no": 3,
+        "instruction": "3. 고추장, 다진 마늘, 다진 파, 매실액, 고춧가루, 후춧가루, 물을 섞어 양념장을 만든다."
+      },
+      {
+        "step_no": 4,
+        "instruction": "4. 매실장아찌는 채썬다."
+      },
+      {
+        "step_no": 5,
+        "instruction": "5. 팬에 과메기를 놓고 고추장양념을 발라가며 살짝 굽는다."
+      },
+      {
+        "step_no": 6,
+        "instruction": "6. 매실장아찌를 구운 과메기위에 올려 마무리한다."
+      }
+    ],
+    "review": "원문과 외관 대조; 실제 배합·분량·조리 결과·보관 검증 아님"
+  }
+]
