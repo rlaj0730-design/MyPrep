@@ -2,7 +2,9 @@
 
 냉장고에 남은 재료를 사진으로 찍거나 이름을 입력하면 그 재료로 만들 수 있는 요리를 찾을 수 있습니다. 메뉴를 고르고 끼니 수를 바꾸면 필요한 재료량과 예상 비용이 함께 바뀝니다.
 
-[43초 시연 영상](docs/demo/app-demo.mp4) · [푸드렌즈 화면](docs/screenshots/foodlens.jpg) · [직접 입력 화면](docs/screenshots/foodlens-manual.jpg) · [로컬 실행](#로컬-실행)
+## 시연
+
+[전체 영상 다운로드 (MP4 · 43초)](https://raw.githubusercontent.com/rlaj0730-design/MyPrep/main/docs/demo/app-demo.mp4) · [푸드렌즈 화면](docs/screenshots/foodlens.jpg) · [직접 입력 화면](docs/screenshots/foodlens-manual.jpg) · [로컬 실행](#로컬-실행)
 
 ![홈에서 재료를 사진으로 찾고 추천 메뉴를 고르는 발표 시연](docs/screenshots/app-demo.gif)
 
