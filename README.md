@@ -18,7 +18,7 @@
 2. **메뉴 고르기.** 입력한 이름을 DB의 식재료와 연결한 뒤 일치 재료 수, 일치 비율, 조리 시간 순으로 최대 20개 메뉴를 고릅니다. 사진을 읽는 단계와 달리 이 순위는 SQL로 계산합니다. [추천 쿼리](server/routes/foodlens.js)
 3. **끼니 수 바꾸기.** 필요한 분량과 비용을 다시 계산하고 집에 있는 재료는 추가 비용에서 뺍니다. 가격이나 수량을 모르는 재료는 계산 가능한 합계와 구분합니다. [계산 코드](server/lib/recipe-preparation.js) · [분량과 비용 테스트](server/tests/sample-data.test.cjs)
 
-`frontend/`는 React·TypeScript 화면과 API 중계를, `server/`는 Express와 MySQL 조회를 맡습니다. `database/sample/`에는 재현용 레시피 10개와 식재료 16개가 들어 있습니다. 샘플 가격은 기능 확인용으로 만든 값입니다.
+`frontend/`는 React·TypeScript 화면과 API 중계를, `server/`는 Express와 MySQL 조회를 맡습니다. `database/sample/`에는 재현용 레시피 10개와 식재료 16개가 들어 있습니다. 샘플 가격은 기능 확인용으로 만든 값입니다. 음식 사진은 위의 발표 영상과 스크린샷에서 볼 수 있습니다. 로컬 실행에서는 원본 사진을 참조하는 메뉴의 썸네일이 비어 있을 수 있습니다.
 
 ## 로컬 실행
 
